@@ -15,1019 +15,814 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Jost:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&amp;family=Jost:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="site-header">
-  <div class="nav-top">
-    <div class="brand-lockup">
-      <a class="logo" href="#" aria-label="HAFOD Home">
-        <img class="logo-img" src="assets/brand/hafod-logo-b.svg" alt="HAFOD">
-      </a>
-      <span class="logo-sub">Functional Dog Wear Studio</span>
+<header class="ed-header">
+  <div class="ed-nav">
+    <div class="brand-lock" onclick="switchView('collection')">
+      <img src="assets/brand/hafod-logo-b-inv.svg" alt="HAFOD">
+      <span class="brand-tag">Functional Dog Wear Studio</span>
     </div>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#videos">Video Lab</a>
-      <a href="#products">Catalog</a>
-      <a href="#materials">3-Layer Pad</a>
-      <a href="#sizing">Sizing &amp; Fit</a>
-      <a href="#ondogs">On Dogs</a>
-      <a href="#how">Wholesale &amp; ODM</a>
-      <a href="#faq">FAQ</a>
-      <a class="nav-cta" href="#contact">Request Price List</a>
+    <nav class="ed-tabs" aria-label="Studio Sections">
+      <button type="button" class="ed-tab active" data-view="collection">Collection</button>
+      <button type="button" class="ed-tab" data-view="lab">Pad &amp; Motion Lab</button>
+      <button type="button" class="ed-tab" data-view="sizing">Sizing &amp; Care</button>
+      <button type="button" class="ed-tab" data-view="wholesale">Wholesale &amp; Archive</button>
     </nav>
+    <a class="ed-cta" href="#contact">Request Price List</a>
   </div>
-  <div class="subnav-bar">
-    <div class="subnav-inner" aria-label="Catalog Categories">
-      <span class="subnav-label">Jump to line:</span>
-      <a class="subnav-pill" href="#products">01 · Elbow Sleeves</a>
-      <a class="subnav-pill festive" href="#holiday">Q4 Holiday Capsule</a>
-      <a class="subnav-pill" href="#suits">02 · Half-Body Shirts (4 Fabrics)</a>
-      <a class="subnav-pill" href="#hoodies">03 · Full-Length Hoodies (3 Warmths)</a>
-      <a class="subnav-pill" href="#fourleg">04 · Four-Leg &amp; Dry-Cool</a>
-      <a class="subnav-pill" href="#more">More Pieces</a>
+  <div class="cat-strip" id="cat-strip">
+    <div class="cat-strip-inner" aria-label="Catalog Categories">
+      <a class="cat-link" href="#products"><span>01</span> Elbow Sleeves</a>
+      <a class="cat-link festive" href="#holiday"><span>✦</span> Holiday Capsule</a>
+      <a class="cat-link" href="#suits"><span>02</span> Half-Body Shirts</a>
+      <a class="cat-link" href="#hoodies"><span>03</span> Winter Hoodies</a>
+      <a class="cat-link" href="#fourleg"><span>04</span> Four-Leg &amp; Dry-Cool</a>
+      <a class="cat-link" href="#more"><span>05</span> Studio Pieces</a>
     </div>
   </div>
 </header>
 
 <main>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="kicker"><span class="dot"></span> Direct Studio Wholesale · ODM · Dropship Ready</span>
-        <h1>Joint-cushioned &amp; climate-graded dog wear, engineered for medium &amp; large breeds</h1>
-        <p class="lead">We design and manufacture original-print elbow sleeves, breathable half-body elbow shirts, winter sweatshirts, and UPF50+ dry-touch cooling wear for dogs 7.5–50 kg (16–110 lbs). Built for specialty pet boutiques, canine rehab retailers, and online brands.</p>
-        <div class="hero-actions">
-          <a class="btn" href="#contact">Request Wholesale Price List</a>
-          <a class="btn ghost" href="#products">Browse Graded Catalog</a>
-        </div>
-        <div class="b2b-strip">
-          <div class="b2b-stat">
-            <div class="num">6 pcs / 10 mixed</div>
-            <div class="lbl">Low wholesale MOQ (mix sizes &amp; colors freely)</div>
-          </div>
-          <div class="b2b-stat">
-            <div class="num">48h Dispatch</div>
-            <div class="lbl">In-stock items; free China-leg delivery to forwarder</div>
-          </div>
-          <div class="b2b-stat">
-            <div class="num">60 pcs Custom</div>
-            <div class="lbl">Custom prints / MTO runs (up to 2 colorways, ~4–5 wks)</div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-media">
-        <img src="assets/hero.jpg" alt="Border collie wearing HAFOD padded elbow protection sleeves">
-        <div class="hero-caption">
-          <span>3-Layer Cooling-Silk + Encased 3D Cushioning Core</span>
-          <span class="mono">7.5 – 50 KG</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- =====================================================================
+     VIEW 01 · COLLECTION (Clean Lookbook & Line Sheet)
+     ===================================================================== -->
+<div class="ed-view active" id="view-collection">
 
-<!-- WHY SOURCE FROM HAFOD -->
-<section style="padding-top:16px">
-  <div class="wrap">
-    <div class="props">
-      <div class="prop">
-        <div class="prop-ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div>
-        <h3>Original Studio Illustrations</h3>
-        <p>Every print and pattern is developed in-house — differentiated boutique aesthetics rather than clinical black neoprene or commodity marketplace clones.</p>
-      </div>
-      <div class="prop">
-        <div class="prop-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8M12 8v8"/></svg></div>
-        <h3>True Medium–Large Grading</h3>
-        <p>Dedicated size curves for 7.5–50 kg (16–110 lbs) regular builds — Retrievers, Labradors, Collies, Shepherds, Huskies, Bernese &amp; Standard Poodles.</p>
-      </div>
-      <div class="prop">
-        <div class="prop-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h6M7 16h8"/></svg></div>
-        <h3>Neutral Pack &amp; Clean Media</h3>
-        <p>Packed in neutral size-only clear zip polybags (zero Chinese text) with documented gram weights, white-BG photos, worn lookbooks &amp; studio product videos.</p>
-      </div>
-      <div class="prop">
-        <div class="prop-ico"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></div>
-        <h3>Dual-Line Agile Supply</h3>
-        <p>Partner factory line for volume plus our own studio line for small-batch agility. Transparent restock status so you never build dead-end listings.</p>
+  <!-- Minimalist Editorial Hero -->
+  <section class="ed-hero">
+    <div class="wrap">
+      <div class="ed-hero-grid">
+        <div>
+          <div class="eyebrow"><span class="edot"></span> Direct Studio Wholesale &amp; ODM</div>
+          <h1>Joint-cushioned &amp; climate-graded apparel for medium &amp; large dogs.</h1>
+          <p class="lead">Original-print elbow sleeves, breathable half-body shirts, winter sweatshirts, and UPF50+ dry-cool wear graded for 7.5–50 kg (16–110 lbs).</p>
+          <div class="hero-btns">
+            <a class="btn-primary" href="#contact">Request Wholesale Price List</a>
+            <a class="btn-text" href="#sec-reels">Studio Motion Proof (6) ↓</a>
+          </div>
+          <div class="ed-metrics">
+            <div class="ed-metric">
+              <div class="k"><em>6</em> pcs / <em>10</em> mixed</div>
+              <div class="v">Stocked wholesale MOQ</div>
+            </div>
+            <div class="ed-metric">
+              <div class="k"><em>48h</em> Dispatch</div>
+              <div class="v">Free China forwarder delivery</div>
+            </div>
+            <div class="ed-metric">
+              <div class="k"><em>60</em> pcs Custom</div>
+              <div class="v">Private-label &amp; custom prints</div>
+            </div>
+          </div>
+        </div>
+        <div class="ed-hero-photo">
+          <img src="assets/hero.jpg" alt="Border collie and golden retriever wearing HAFOD padded elbow protection sleeves">
+          <div class="ed-photo-cap">
+            <span>Cooling-Silk + Encased 3D Cushioning Core</span>
+            <span>7.5 – 50 KG</span>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- MOTION & IMPACT VIDEO LAB -->
-<section id="videos" class="band-alt">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Studio Bench Tests · In-House Craft · Motion Proof</div>
-        <h2>Motion, Impact &amp; Studio Craft Video Lab</h2>
-        <p class="sec-sub">Real bench tests, in-house sewing craft, and outdoor motion footage — click the featured style below any video to inspect full specifications, sizing, and wholesale inquiry options.</p>
+  <!-- Open Hairline Silhouette Index -->
+  <section id="buying-guide" class="ed-index">
+    <div class="wrap">
+      <div class="sec-top">
+        <h2>Four Silhouettes · Assortment Index</h2>
+        <span class="sec-kicker">Click any style card below for full fit notes, size chart &amp; video</span>
+      </div>
+      <table class="hairline-table">
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Silhouette</th>
+            <th>Anchor Structure</th>
+            <th>Primary Breed &amp; Coat Match</th>
+            <th style="text-align:right;padding-right:0">Line</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="idx-num">01</td>
+            <td><span class="idx-title">Gen-2 Elbow Sleeves</span><span class="idx-range">L–3XL</span></td>
+            <td>Cross-back strap · 90% open torso</td>
+            <td>Fluffy &amp; double-coated breeds · 4-season callus care</td>
+            <td class="idx-go"><a href="#products">14 Prints ↓</a></td>
+          </tr>
+          <tr>
+            <td class="idx-num">02</td>
+            <td><span class="idx-title">Half-Body Elbow Shirts</span><span class="idx-range">3XL–9XL</span></td>
+            <td>Zero-slip chest bodice · cropped back</td>
+            <td>Sleek short-coated breeds · 4 breathable fabric weights</td>
+            <td class="idx-go"><a href="#suits">11 Prints ↓</a></td>
+          </tr>
+          <tr>
+            <td class="idx-num">03</td>
+            <td><span class="idx-title">Full-Length Hoodies</span><span class="idx-range">3XL–9XL</span></td>
+            <td>Full neck-to-tail cut · hidden elbow pad</td>
+            <td>Short-haired, senior &amp; cold-climate dogs · 3 warmth tiers</td>
+            <td class="idx-go"><a href="#hoodies">6 Prints ↓</a></td>
+          </tr>
+          <tr>
+            <td class="idx-num">04</td>
+            <td><span class="idx-title">Four-Leg &amp; Dry-Cool</span><span class="idx-range">3XL–9XL</span></td>
+            <td>Dual-zone padded cotton / UPF50+ ice-silk</td>
+            <td>Floor loungers (Male/Female cuts) &amp; dry summer UV cooling</td>
+            <td class="idx-go"><a href="#fourleg">5 Styles ↓</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 1-Row 6-Cell Editorial Filmstrip -->
+  <section id="sec-reels" class="ed-reel-band">
+    <div class="wrap">
+      <div class="sec-top" style="margin-bottom:18px">
+        <h2>Studio Bench &amp; Motion Proof</h2>
+        <span class="sec-kicker">Hover to preview · Click to watch full clip &amp; view style</span>
+      </div>
+      <div class="ed-reel-row">
+        <div class="ed-reel-cell" data-reel="assets/videos/impact-test.mp4" data-poster="assets/videos/impact-test-poster.jpg" data-title="01 · Acoustic Knock Test" data-desc="Bare-knuckle floor knock vs. cushioned 3D pad thud (Sound On)" data-style="lazy-duck" data-sound="1">
+          <div class="ed-reel-frame">
+            <video src="assets/videos/impact-test.mp4" poster="assets/videos/impact-test-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <span class="ed-reel-badge sound">♪ Sound</span>
+          </div>
+          <div class="ed-reel-cap">
+            <div class="ed-reel-title"><span>01</span> Knock Test</div>
+            <div class="ed-reel-sub">Bare floor vs. 3D pad</div>
+          </div>
+        </div>
+
+        <div class="ed-reel-cell" data-reel="assets/videos/pad-rebound.mp4" data-poster="assets/videos/pad-rebound-poster.jpg" data-title="02 · 3-Layer Pad Rebound" data-desc="2x macro rebound &amp; smooth micro-porous Cooling-Silk inner surface" data-style="whale-tale">
+          <div class="ed-reel-frame">
+            <video src="assets/videos/pad-rebound.mp4" poster="assets/videos/pad-rebound-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <span class="ed-reel-badge">▶ 2x Macro</span>
+          </div>
+          <div class="ed-reel-cap">
+            <div class="ed-reel-title"><span>02</span> Pad Rebound</div>
+            <div class="ed-reel-sub">Cooling-Silk &amp; 3D core</div>
+          </div>
+        </div>
+
+        <div class="ed-reel-cell" data-reel="assets/videos/inside-out.mp4" data-poster="assets/videos/inside-out-poster.jpg" data-title="03 · Inside-Out Pad Area" data-desc="Turned inside-out: color-block sleeve maps 1:1 to internal wrap pad" data-style="whale-tale">
+          <div class="ed-reel-frame">
+            <video src="assets/videos/inside-out.mp4" poster="assets/videos/inside-out-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <span class="ed-reel-badge">▶ Coverage</span>
+          </div>
+          <div class="ed-reel-cap">
+            <div class="ed-reel-title"><span>03</span> Inside-Out</div>
+            <div class="ed-reel-sub">1:1 wrap-around area</div>
+          </div>
+        </div>
+
+        <div class="ed-reel-cell" data-reel="assets/videos/studio-craft.mp4" data-poster="assets/videos/studio-craft-poster.jpg" data-title="04 · Studio Sewing Craft" data-desc="In-house pairing of Cooling-Silk &amp; oval 3D pad into Peace Deer sleeve" data-style="peace-deer">
+          <div class="ed-reel-frame">
+            <video src="assets/videos/studio-craft.mp4" poster="assets/videos/studio-craft-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <span class="ed-reel-badge">▶ Craft</span>
+          </div>
+          <div class="ed-reel-cap">
+            <div class="ed-reel-title"><span>04</span> Studio Craft</div>
+            <div class="ed-reel-sub">In-house pad stitching</div>
+          </div>
+        </div>
+
+        <div class="ed-reel-cell" data-reel="assets/videos/sleeve-walkthrough.mp4" data-poster="assets/videos/sleeve-walkthrough-poster.jpg" data-title="05 · Gen-2 Sleeve in Stride" data-desc="Anchored over the elbow through full stride, sitting &amp; floor resting" data-style="street-leopard">
+          <div class="ed-reel-frame">
+            <video src="assets/videos/sleeve-walkthrough.mp4" poster="assets/videos/sleeve-walkthrough-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <span class="ed-reel-badge">▶ Stride</span>
+          </div>
+          <div class="ed-reel-cap">
+            <div class="ed-reel-title"><span>05</span> In Stride</div>
+            <div class="ed-reel-sub">Quick-strap stability</div>
+          </div>
+        </div>
+
+        <div class="ed-reel-cell" data-reel="assets/videos/cooling-motion.mp4" data-poster="assets/videos/cooling-motion-poster.jpg" data-title="06 · Dry-Touch Ice-Silk" data-desc="UPF50+ 4-way stretch sprint mobility — instant dry cooling, never soak" data-style="ice-fourleg">
+          <div class="ed-reel-frame">
+            <video src="assets/videos/cooling-motion.mp4" poster="assets/videos/cooling-motion-poster.jpg" muted loop playsinline preload="metadata"></video>
+            <span class="ed-reel-badge">▶ UPF 50+</span>
+          </div>
+          <div class="ed-reel-cap">
+            <div class="ed-reel-title"><span>06</span> Dry-Cool</div>
+            <div class="ed-reel-sub">4-way stretch sprint</div>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="video-grid">
-      <article class="vid-card">
-        <div class="vid-stage">
+  </section>
+
+  <!-- CATEGORY 01 · SLEEVES -->
+  <section id="products" class="cat-section">
+    <div class="wrap">
+      <div class="cat-head">
+        <div class="cat-head-left">
+          <span class="cat-num">Category 01 · Sold by the Pair</span>
+          <h2>Gen-2 Elbow Protection Sleeves</h2>
+        </div>
+        <div class="cat-head-right">100% Cotton shell · Encased 3D pad + Cooling-Silk lining · L–3XL</div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code">01A</span>
+            <h3>Everyday Core — Short Cut</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>Fits ~90% of medium &amp; large breeds · 7 Prints</span>
+            <span class="dots-meter"><i class="on"></i><i class="on"></i><i></i><i></i></span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-sleeve-daily"></div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code ice">01B</span>
+            <h3>Tall-Breed Edition — Long Cut (+5 cm)</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>Standard Poodles &amp; long-legged builds · XL–3XL</span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-sleeve-long"></div>
+      </div>
+
+      <!-- Restrained Editorial Holiday Feature -->
+      <div id="holiday" class="ed-holiday">
+        <div class="ed-hol-split">
+          <img src="assets/gallery/scene-xmas-1.jpg" alt="Dogs wearing HAFOD Christmas sleeves and plush charms" loading="lazy">
+          <div class="ed-hol-copy">
+            <div class="eyebrow">01C · Q4 Holiday &amp; Gifting Capsule</div>
+            <h3>Christmas Woodland Sleeves &amp; Clip-On Charm Bar</h3>
+            <p>Festive woodland prints proven at $45+ USD retail in North America, paired with 14 interchangeable clip-on plush charms (available solo or in 3-pc / 5-pc blind packs).</p>
+            <button type="button" class="btn-text" data-open="holiday-charms">View Charm Dimensions &amp; Pack Options →</button>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-sleeve-xmas"></div>
+
+        <div class="ed-charms-bar">
+          <div class="ed-charms-top">
+            <span class="ed-tier-spec" style="color:var(--ink)">14 Clip-On Holiday Plush Charms</span>
+            <button type="button" class="ed-quote-btn" data-quote="holiday-charms" style="color:var(--coral)">+ Add Charms Line to Quote</button>
+          </div>
+          <div class="ed-charms-grid" id="charms-strip"></div>
+        </div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code warm">01D</span>
+            <h3>Lunar New Year — Crimson &amp; Gold</h3>
+          </div>
+          <div class="ed-tier-spec"><span>Festive Capsule · L–3XL</span></div>
+        </div>
+        <div class="ed-grid" id="grid-sleeve-cny"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 02 · HALF-BODY SHIRTS -->
+  <section id="suits" class="cat-section">
+    <div class="wrap">
+      <div class="cat-head">
+        <div class="cat-head-left">
+          <span class="cat-num">Category 02 · Zero-Slip Front Bodice</span>
+          <h2>Half-Body Elbow Shirts</h2>
+        </div>
+        <div class="cat-head-right">4 season-graded fabrics · Cropped back keeps lower coat cool · 3XL–9XL</div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code ice">02A</span>
+            <h3>Summer Open-Work Eyelet Mesh &amp; Sheer Cotton Gauze</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>100% Cotton · High-Summer Airflow</span>
+            <span class="dots-meter ice"><i class="on"></i><i></i><i></i><i></i></span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-shirt-summer-cotton"></div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code">02B</span>
+            <h3>Silky Korean-Linen Fine Mesh</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>100% Polyester · Fur-Repelling Drape · Self-Bound Trim</span>
+            <span class="dots-meter"><i class="on"></i><i class="on"></i><i></i><i></i></span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-shirt-linen"></div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code">02C</span>
+            <h3>All-Season Combed Cotton Jersey · Pad-Visible Raglan</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>Color-Block Marks Internal Pad 1:1</span>
+            <span class="dots-meter"><i class="on"></i><i class="on"></i><i></i><i></i></span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-shirt-jersey"></div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code">02D</span>
+            <h3>Spring / Fall Structured Cotton Double-Knit</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>100% Cotton · Ribbed Trim</span>
+            <span class="dots-meter"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-shirt-cotton"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 03 · FULL-LENGTH HOODIES -->
+  <section id="hoodies" class="cat-section">
+    <div class="wrap">
+      <div class="cat-head">
+        <div class="cat-head-left">
+          <span class="cat-num">Category 03 · Full Neck-to-Tail Warmth</span>
+          <h2>Full-Length Elbow Sweatshirts &amp; Winter Suits</h2>
+        </div>
+        <div class="cat-head-right">3 insulation tiers · Hidden front-elbow joint pads · 3XL–9XL</div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code warm">03A</span>
+            <h3>Early-Autumn Cotton Double-Knit</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>100% Cotton · Festive Piping</span>
+            <span class="dots-meter warm"><i class="on"></i><i class="on"></i><i></i></span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-hoodie-cny"></div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code warm">03B</span>
+            <h3>Soft-Brushed Cotton · Upgraded High-Density Pad</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>Low Fur-Cling Exterior · Thickest Pad Core</span>
+            <span class="dots-meter warm"><i class="on"></i><i class="on"></i><i class="on"></i></span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-hoodie-brushed"></div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code warm">03C</span>
+            <h3>Deep-Winter 3-Layer Quilted Air-Knit</h3>
+          </div>
+          <div class="ed-tier-spec">
+            <span>Air-Pocket Insulation · Scalloped Cuff</span>
+            <span class="dots-meter warm"><i class="on"></i><i class="on"></i><i class="on"></i></span>
+          </div>
+        </div>
+        <div class="ed-grid" id="grid-hoodie-winter"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORY 04 & 05 · FOUR-LEG, COOLING & LIFESTYLE -->
+  <section id="fourleg" class="cat-section">
+    <div class="wrap">
+      <div class="cat-head" id="vests">
+        <div class="cat-head-left">
+          <span class="cat-num">Category 04 · Full-Body &amp; Dry-Cool</span>
+          <h2>Four-Leg Suits &amp; UPF50+ Ice-Silk Series</h2>
+        </div>
+        <div class="cat-head-right">Anatomical dual-zone padded cotton vs. dry-contact UV cooling</div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code">04A</span>
+            <h3>4-Leg Joint-Padded Cotton Suits</h3>
+          </div>
+          <div class="ed-tier-spec"><span>Separate Male &amp; Female Cuts · Hock-Cleared · 3XL–8XL</span></div>
+        </div>
+        <div class="ed-grid" id="grid-fourleg-cotton"></div>
+      </div>
+
+      <div class="ed-tier">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code ice">04B</span>
+            <h3>UPF50+ Dry-Touch Ice-Silk (4-Leg &amp; Raglan Vests)</h3>
+          </div>
+          <div class="ed-tier-spec"><span>80% Nylon / 20% Spandex · Dry Cooling (Never Soak)</span></div>
+        </div>
+        <div class="ed-grid" id="grid-cooling-line"></div>
+      </div>
+
+      <div id="more" class="ed-tier" style="margin-top:52px">
+        <div class="ed-tier-bar">
+          <div class="ed-tier-name">
+            <span class="ed-tier-code">05</span>
+            <h3>Additional Studio Pieces — Little Sakura Set &amp; Gen-2 Female Care</h3>
+          </div>
+          <div class="ed-tier-spec"><span>Non-Padded Boutique Pieces · 3XL–9XL</span></div>
+        </div>
+        <div class="ed-grid" id="grid-more-lifestyle"></div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- =====================================================================
+     VIEW 02 · 3-LAYER PAD & MOTION LAB
+     ===================================================================== -->
+<div class="ed-view" id="view-lab">
+  <section class="lab-section">
+    <div class="wrap">
+      <div class="eyebrow">Construction &amp; Ergonomics</div>
+      <h2 style="font-size:30px;margin-bottom:8px">3-Layer Joint Pad Anatomy</h2>
+      <p style="color:var(--sub);max-width:620px;font-size:15px">Cushioning core sealed inside the middle layer; smooth micro-porous Cooling-Silk against the dog’s elbow skin. Everyday protective apparel, not a medical device.</p>
+
+      <div class="anatomy-split">
+        <svg viewBox="0 0 460 270" role="img" aria-label="Exploded 3-layer elbow pad diagram" style="width:100%;background:#0A1626;border-radius:4px;border:1px solid rgba(197,210,229,0.14)">
+          <polygon points="70,62 245,32 390,62 215,92" fill="#182D47" stroke="#A6F250" stroke-width="1.6"/>
+          <text x="24" y="46" font-family="Jost,sans-serif" font-size="11" letter-spacing="1.5" fill="#A6F250">01 OUTER</text>
+          <text x="225" y="67" text-anchor="middle" font-family="Jost,sans-serif" font-size="12" fill="#F2F5FA">Class-A 100% Cotton Shell</text>
+
+          <polygon points="70,132 245,102 390,132 215,162" fill="rgba(255,160,112,0.12)" stroke="#FFA070" stroke-width="1.6"/>
+          <path d="M115,132 L130,124 L145,135 L160,125 L175,136 L190,126 L205,137 L220,127 L235,138 L250,128 L265,138 L280,128 L295,137 L310,127 L325,135" fill="none" stroke="#FFA070" stroke-width="1.3" stroke-dasharray="3 2"/>
+          <text x="24" y="116" font-family="Jost,sans-serif" font-size="11" letter-spacing="1.5" fill="#FFA070">02 CORE</text>
+          <text x="230" y="150" text-anchor="middle" font-family="Jost,sans-serif" font-size="11.5" fill="#FFA070">Encased 3D Cushioning Mesh</text>
+
+          <polygon points="70,202 245,172 390,202 215,232" fill="rgba(114,214,242,0.12)" stroke="#72D6F2" stroke-width="1.6"/>
+          <circle cx="170" cy="200" r="1.5" fill="#72D6F2"/><circle cx="195" cy="196" r="1.5" fill="#72D6F2"/><circle cx="220" cy="202" r="1.5" fill="#72D6F2"/><circle cx="245" cy="198" r="1.5" fill="#72D6F2"/><circle cx="270" cy="204" r="1.5" fill="#72D6F2"/>
+          <text x="24" y="188" font-family="Jost,sans-serif" font-size="11" letter-spacing="1.5" fill="#72D6F2">03 SKIN</text>
+          <text x="230" y="216" text-anchor="middle" font-family="Jost,sans-serif" font-size="12" fill="#F2F5FA">Micro-Porous Cooling-Silk</text>
+          <text x="230" y="253" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" fill="#8FA5BF">↑ Contacts elbow skin &amp; calluses (smooth, breathable, zero chafing)</text>
+        </svg>
+
+        <div class="layer-rows">
+          <div class="layer-row">
+            <div class="lnum">01</div>
+            <div>
+              <h4>Outer Floor-Contact Shell — Class-A 100% Cotton</h4>
+              <p>Infant-grade cotton knit resists hardwood, tile and stone abrasion quietly without stiff neoprene scraping.</p>
+            </div>
+          </div>
+          <div class="layer-row core">
+            <div class="lnum">02</div>
+            <div>
+              <h4>Middle Rebound Core — Encased 3D Sandwich Mesh</h4>
+              <p>Elastic 3D mesh absorbs downward impact when heavy dogs drop to lie down — completely sealed inside the middle layer (upgraded high-density core on Soft-Brushed Sweatshirts).</p>
+            </div>
+          </div>
+          <div class="layer-row skin">
+            <div class="lnum">03</div>
+            <div>
+              <h4>Inner Skin Layer — Smooth Micro-Porous Cooling-Silk</h4>
+              <p>Low-friction inner face glides gently over elbow calluses while micro-pores dissipate joint heat.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="macro-strip">
+        <figure><img src="assets/details/pad-lining.jpg" alt="Cooling-Silk micro-porous inner pad lining" loading="lazy"><figcaption>Micro-porous Cooling-Silk inner face</figcaption></figure>
+        <figure><img src="assets/details/pad-thickness.jpg" alt="Caliper measuring 3D pad thickness" loading="lazy"><figcaption>Caliper-verified 3D rebound core</figcaption></figure>
+        <figure><img src="assets/details/quick-buckle.jpg" alt="Side-release buckle" loading="lazy"><figcaption>Fur-safe side-release buckle</figcaption></figure>
+        <figure><img src="assets/details/strap-adjust.jpg" alt="Adjustable rubber-core strap" loading="lazy"><figcaption>2 mm rubber-core elastic strap</figcaption></figure>
+        <figure><img src="assets/details/cuff.jpg" alt="Narrowed ribbed cuff" loading="lazy"><figcaption>Narrowed cuff clears paw stride</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="lab-section" style="border-bottom:none">
+    <div class="wrap">
+      <div class="eyebrow">Studio Bench &amp; Motion Archive</div>
+      <h2 style="font-size:26px">Impact, Craft &amp; Stride Proof</h2>
+      <div class="film-grid">
+        <div class="film-item">
           <video src="assets/videos/impact-test.mp4" poster="assets/videos/impact-test-poster.jpg" controls playsinline preload="metadata"></video>
-          <span class="vid-pill"><span class="vdot"></span> Sound On · Knock Test</span>
+          <div class="film-meta"><div class="fk">01 · Sound On</div><h3>Acoustic Knock Test</h3><p>Bare-knuckle floor knock vs. muted 3D pad thud.</p></div>
         </div>
-        <div class="vid-meta">
-          <div>
-            <h3>01 · Acoustic Impact Test</h3>
-            <p>Hear the contrast: sharp bare-knuckle floor knock vs. muted, cushioned thud inside our 3D padded sleeve.</p>
-          </div>
-          <button type="button" class="vid-jump" data-open="lazy-duck">
-            <span class="vid-jump-left">
-              <img src="assets/suits/lazy-duck.jpg" alt="Lazy Duck Hoodie" loading="lazy">
-              <span>Lazy Duck · Brushed Hoodie</span>
-            </span>
-            <span class="vid-jump-arrow">View Style →</span>
-          </button>
-        </div>
-      </article>
-
-      <article class="vid-card">
-        <div class="vid-stage">
+        <div class="film-item">
           <video src="assets/videos/pad-rebound.mp4" poster="assets/videos/pad-rebound-poster.jpg" muted loop controls playsinline preload="metadata"></video>
-          <span class="vid-pill"><span class="vdot"></span> 2x Macro Rebound</span>
+          <div class="film-meta"><div class="fk">02 · Macro</div><h3>3-Layer Rebound</h3><p>Plump cotton shell &amp; Cooling-Silk inner surface.</p></div>
         </div>
-        <div class="vid-meta">
-          <div>
-            <h3>02 · 3-Layer Pad &amp; Rebound</h3>
-            <p>Plump cotton shell outside; smooth micro-porous Cooling-Silk skin layer sealing the 3D rebound mesh inside.</p>
-          </div>
-          <button type="button" class="vid-jump" data-open="whale-tale">
-            <span class="vid-jump-left">
-              <img src="assets/suits/whale-tale.jpg" alt="Whale of a Tale Shirt" loading="lazy">
-              <span>Whale of a Tale · Shirt</span>
-            </span>
-            <span class="vid-jump-arrow">View Style →</span>
-          </button>
-        </div>
-      </article>
-
-      <article class="vid-card">
-        <div class="vid-stage">
+        <div class="film-item">
           <video src="assets/videos/inside-out.mp4" poster="assets/videos/inside-out-poster.jpg" muted loop controls playsinline preload="metadata"></video>
-          <span class="vid-pill"><span class="vdot"></span> Coverage Proof</span>
+          <div class="film-meta"><div class="fk">03 · Coverage</div><h3>Inside-Out Pad Area</h3><p>Color-block sleeve maps 1:1 to internal wrap pad.</p></div>
         </div>
-        <div class="vid-meta">
-          <div>
-            <h3>03 · Inside-Out Pad Area</h3>
-            <p>Turned inside-out live on camera: solid sky-blue sleeve maps 1:1 to wrap-around front &amp; lateral padding.</p>
-          </div>
-          <button type="button" class="vid-jump" data-open="whale-tale">
-            <span class="vid-jump-left">
-              <img src="assets/suits/whale-tale.jpg" alt="Whale of a Tale Shirt" loading="lazy">
-              <span>Whale of a Tale · Shirt</span>
-            </span>
-            <span class="vid-jump-arrow">View Style →</span>
-          </button>
-        </div>
-      </article>
-
-      <article class="vid-card">
-        <div class="vid-stage">
+        <div class="film-item">
           <video src="assets/videos/studio-craft.mp4" poster="assets/videos/studio-craft-poster.jpg" muted loop controls playsinline preload="metadata"></video>
-          <span class="vid-pill"><span class="vdot"></span> Studio Craftsmanship</span>
+          <div class="film-meta"><div class="fk">04 · Studio</div><h3>In-House Sleeve Sewing</h3><p>Pairing Cooling-Silk &amp; oval 3D pad stack.</p></div>
         </div>
-        <div class="vid-meta">
-          <div>
-            <h3>04 · In-House Sleeve Sewing</h3>
-            <p>Inside our studio: pairing the micro-porous Cooling-Silk &amp; oval 3D pad stack into our Peace Deer sleeve.</p>
-          </div>
-          <button type="button" class="vid-jump" data-open="peace-deer">
-            <span class="vid-jump-left">
-              <img src="assets/products/peace-deer.jpg" alt="Peace Deer Sleeve" loading="lazy">
-              <span>Peace Deer · Holiday Sleeve</span>
-            </span>
-            <span class="vid-jump-arrow">View Style →</span>
-          </button>
-        </div>
-      </article>
-
-      <article class="vid-card">
-        <div class="vid-stage">
+        <div class="film-item">
           <video src="assets/videos/sleeve-walkthrough.mp4" poster="assets/videos/sleeve-walkthrough-poster.jpg" muted loop controls playsinline preload="metadata"></video>
-          <span class="vid-pill"><span class="vdot"></span> Stride Stability</span>
+          <div class="film-meta"><div class="fk">05 · Stride</div><h3>Gen-2 Sleeve in Motion</h3><p>Stays anchored through stride &amp; floor resting.</p></div>
         </div>
-        <div class="vid-meta">
-          <div>
-            <h3>05 · Gen-2 Sleeve in Stride</h3>
-            <p>Stays anchored over the elbow through full stride, sitting and hard-floor resting; quick-buckle strap tour.</p>
-          </div>
-          <a class="vid-jump" href="#products">
-            <span class="vid-jump-left">
-              <img src="assets/products/street-leopard.jpg" alt="Gen-2 Elbow Sleeves" loading="lazy">
-              <span>Gen-2 Elbow Sleeves (14 Prints)</span>
-            </span>
-            <span class="vid-jump-arrow">Browse Line ↓</span>
-          </a>
-        </div>
-      </article>
-
-      <article class="vid-card">
-        <div class="vid-stage">
+        <div class="film-item">
           <video src="assets/videos/cooling-motion.mp4" poster="assets/videos/cooling-motion-poster.jpg" muted loop controls playsinline preload="metadata"></video>
-          <span class="vid-pill"><span class="vdot ice"></span> UPF50+ Dry-Cool</span>
+          <div class="film-meta"><div class="fk">06 · UPF 50+</div><h3>Dry-Touch Ice-Silk</h3><p>4-way stretch sprint mobility; never soak in water.</p></div>
         </div>
-        <div class="vid-meta">
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- =====================================================================
+     VIEW 03 · SIZING & CARE (Full cm/in Hairline Spec Tables + Hangtag Care)
+     ===================================================================== -->
+<div class="ed-view" id="view-sizing">
+  <section class="spec-section" style="border-bottom:none">
+    <div class="wrap">
+      <div class="eyebrow">Technical Specifications · 7.5 – 50 KG</div>
+      <h2 style="font-size:30px;margin-bottom:8px">Measurement, Size Matrices &amp; Care</h2>
+      <p style="color:var(--sub);max-width:680px;font-size:14.5px">Built for regular-proportioned medium &amp; large dogs <b>7.5–50 kg (16–110 lbs)</b>. Not graded for specialty proportions (French Bulldogs, Corgis, Sighthounds) or giant breeds over 50 kg.</p>
+
+      <div class="measure-pair">
+        <div class="measure-item">
+          <svg viewBox="0 0 260 250" role="img" aria-label="Elbow sleeve measurement diagram">
+            <path d="M92 34 Q86 24 100 20 L156 20 Q170 24 164 34 L158 178 Q158 192 148 194 L108 194 Q98 192 98 178 Z" fill="rgba(166,242,80,0.10)" stroke="#A6F250" stroke-width="1.8"/>
+            <rect x="98" y="194" width="60" height="28" rx="4" fill="#182D47" stroke="#A6F250" stroke-width="1.8"/>
+            <line x1="196" y1="22" x2="196" y2="220" stroke="#FFA070" stroke-width="1.6"/>
+            <text x="206" y="124" font-family="Jost,sans-serif" font-size="14" fill="#FFA070">A</text>
+            <ellipse cx="128" cy="96" rx="35" ry="10" fill="none" stroke="#FFA070" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <text x="48" y="100" font-family="Jost,sans-serif" font-size="14" fill="#FFA070">B</text>
+            <ellipse cx="128" cy="222" rx="31" ry="8" fill="none" stroke="#FFA070" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <text x="48" y="226" font-family="Jost,sans-serif" font-size="14" fill="#FFA070">C</text>
+          </svg>
           <div>
-            <h3>06 · Dry-Touch Ice-Silk</h3>
-            <p>High-stretch 4-leg sprint mobility &amp; instant dry contact cooling — never soak in water, zero damp coat.</p>
+            <h3>Sleeves (Short vs. Long +5 cm)</h3>
+            <ol>
+              <li><b>B · Limb Circumference (Primary)</b> — Widest upper foreleg just below the elbow.</li>
+              <li><b>A · Sleeve Length</b> — Shoulder blade down to wrist. Stock 85% Short / 15% Long (Long strictly for Standard Poodles &amp; tall Doodles).</li>
+              <li><b>C · Cuff Opening</b> — Ribbed cuff stretches; match or slightly exceed wrist girth.</li>
+            </ol>
           </div>
-          <button type="button" class="vid-jump" data-open="ice-fourleg">
-            <span class="vid-jump-left">
-              <img src="assets/fourleg/ice-fourleg.jpg" alt="Dry-Touch Ice-Silk 4-Leg Suit" loading="lazy">
-              <span>Zone-Out Green / Quiet Blue</span>
-            </span>
-            <span class="vid-jump-arrow">View Style →</span>
-          </button>
         </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- FORM-FACTOR BUYING MATRIX -->
-<section id="buying-guide">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Assortment Planning</div>
-        <h2>4 Joint-Protection Form Factors — Buyer’s Matrix</h2>
-        <p class="sec-sub">How retailers combine our four silhouettes across coat types, indoor floor habits, and regional climates.</p>
-      </div>
-    </div>
-    <div class="matrix-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Form Factor</th>
-            <th>Anti-Slip Stability</th>
-            <th>Torso Airflow</th>
-            <th>Best Breed / Coat Match</th>
-            <th>Target Climate &amp; Use Case</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><b>01 · Gen-2 Elbow Sleeves</b><br><span class="mono" style="font-size:11.5px;color:var(--sub)">L–3XL · Short &amp; Long (+5 cm)</span></td>
-            <td>Adjustable elastic cross-back strap + narrowed cuff</td>
-            <td><b>Maximum</b> (90% of torso uncovered)</td>
-            <td>Fluffy &amp; double-coated breeds (Goldens, Collies, Huskies, Poodles)</td>
-            <td>4-season hard-floor callus cushioning, lick barrier &amp; holiday gift bundles</td>
-          </tr>
-          <tr>
-            <td><b>02 · Half-Body Elbow Shirts</b><br><span class="mono" style="font-size:11.5px;color:var(--sub)">3XL–9XL · 4 Fabric Weights</span></td>
-            <td><b>Zero-slip</b> integrated chest &amp; shoulder bodice</td>
-            <td><b>High</b> (cropped half-back leaves lower coat open)</td>
-            <td>Slick short-coated breeds where straps slide (Labradors, Pointers) + active dogs</td>
-            <td>Graded from high-summer open-work cotton mesh to spring/fall double-knit</td>
-          </tr>
-          <tr>
-            <td><b>03 · Full-Length Elbow Hoodies</b><br><span class="mono" style="font-size:11.5px;color:var(--sub)">3XL–9XL · 3 Warmth Tiers</span></td>
-            <td><b>Zero-slip</b> full neck-to-tail sweatshirt cut</td>
-            <td>Insulated warmth (low-fur-cling brushed or quilted)</td>
-            <td>Short-haired, senior, or cold-climate medium &amp; large dogs</td>
-            <td>Autumn/winter indoor unheated floors &amp; chilly outdoor walks</td>
-          </tr>
-          <tr>
-            <td><b>04 · 4-Leg Joint-Padded Suits</b><br><span class="mono" style="font-size:11.5px;color:var(--sub)">3XL–8XL · Male &amp; Female Cuts</span></td>
-            <td><b>Full-body anchor</b> (hock joint cleared for stride)</td>
-            <td>Breathable cotton jersey</td>
-            <td>Heavy floor-loungers + shedding or outdoor grass/burr control</td>
-            <td>Pads front elbows + hind-leg resting zones; doubles as anti-shedding home suit</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== 01 · GEN-2 ELBOW SLEEVES ==================== -->
-<section id="products" style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Category 01 · Sold by the Pair</div>
-        <h2>Gen-2 Elbow Protection Sleeves</h2>
-        <p class="sec-sub">All 14 sleeve designs share our identical 3-layer Cooling-Silk + encased 3D sandwich pad construction, Class-A 100% cotton double-knit shell, and quick-release strap — organized below by everyday cut, tall-breed length, and seasonal gifting capsules.</p>
-      </div>
-    </div>
-
-    <!-- 01A Everyday Short -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>1A · Everyday Core — Short Cut</h3>
-            <span class="tag brand">7 Designs · L–3XL</span>
-          </div>
-          <p class="tier-desc">Year-round core assortment fitting ~90% of medium and large breeds (7.5–50 kg / 16–110 lbs). Click any card for worn photos, video walkthrough, or click <b>+ Quote</b> to build an inquiry list.</p>
-        </div>
-        <div class="weight-meter">
-          <span>All-Season Double-Knit</span>
-          <span class="meter-bars"><i class="on"></i><i class="on"></i><i></i><i></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-sleeve-daily"></div>
-    </div>
-
-    <!-- 01B Tall-Breed Long -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>1B · Tall-Breed Edition — Long Cut (+5 cm)</h3>
-            <span class="tag long">2 Designs · XL–3XL</span>
-          </div>
-          <p class="tier-desc">Identical limb circumference, cuff opening, and weight brackets as Short Cut, with +5 cm extra sleeve length strictly for long-boned legs.</p>
-        </div>
-      </div>
-
-      <div class="cut-guide">
-        <svg viewBox="0 0 360 138" role="img" aria-label="Short Cut vs Long Cut leg proportion comparison" style="width:100%;max-width:350px;margin:0 auto">
-          <rect x="4" y="4" width="168" height="130" rx="10" fill="#F4F6F4" stroke="#DCE3DE"/>
-          <text x="18" y="26" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="600" fill="#2D5A4C">SHORT CUT (90% BREEDS)</text>
-          <path d="M56 42 L78 42 L74 104 L58 104 Z" fill="#E3EEEA" stroke="#2D5A4C" stroke-width="1.8"/>
-          <rect x="58" y="104" width="16" height="8" rx="2" fill="#2D5A4C"/>
-          <circle cx="67" cy="68" r="5" fill="#A6423A"/>
-          <text x="88" y="66" font-family="Inter,sans-serif" font-size="10.5" fill="#1E2623" font-weight="600">Standard leg</text>
-          <text x="88" y="81" font-family="Inter,sans-serif" font-size="9.8" fill="#57635E">Retrievers, Labs,</text>
-          <text x="88" y="94" font-family="Inter,sans-serif" font-size="9.8" fill="#57635E">Collies, Shepherds</text>
-          <text x="18" y="124" font-family="Inter,sans-serif" font-size="9.5" fill="#2D5A4C">✓ Cuff clears wrist cleanly</text>
-
-          <rect x="186" y="4" width="170" height="130" rx="10" fill="#F4F6F4" stroke="#DCE3DE"/>
-          <text x="200" y="26" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="600" fill="#2D5277">LONG CUT (+5 CM)</text>
-          <path d="M236 36 L258 36 L254 112 L238 112 Z" fill="#E4ECF5" stroke="#2D5277" stroke-width="1.8"/>
-          <rect x="238" y="112" width="16" height="8" rx="2" fill="#2D5277"/>
-          <circle cx="247" cy="66" r="5" fill="#A6423A"/>
-          <text x="268" y="66" font-family="Inter,sans-serif" font-size="10.5" fill="#1E2623" font-weight="600">Tall, long leg</text>
-          <text x="268" y="81" font-family="Inter,sans-serif" font-size="9.8" fill="#57635E">Standard Poodles</text>
-          <text x="268" y="94" font-family="Inter,sans-serif" font-size="9.8" fill="#57635E">&amp; lanky Doodle builds</text>
-          <text x="200" y="124" font-family="Inter,sans-serif" font-size="9.5" fill="#2D5277">✓ Prevents ride-up on tall legs</text>
-        </svg>
-        <div style="font-size:13.6px;color:var(--sub)">
-          <b style="color:var(--ink);display:block;margin-bottom:4px">Wholesale Buying Tip: Stock 85% Short / 15% Long</b>
-          Regular medium-to-large breeds have shorter foreleg-to-wrist ratios — putting a Long sleeve on a Labrador or Golden causes cuff bunching. Reserve <b>Long (+5 cm)</b> specifically for Standard Poodle &amp; tall Doodle customers.
-        </div>
-      </div>
-
-      <div class="grid" id="grid-sleeve-long"></div>
-    </div>
-
-    <!-- 01C DEDICATED CHRISTMAS & WOODLAND CAPSULE -->
-    <div id="holiday" class="holiday-capsule">
-      <!-- Subtle 1.5px Botanical Pine & Star Corner Line-Art -->
-      <svg class="hol-corner tl" viewBox="0 0 60 60" fill="none" stroke="#2D5A4C" stroke-width="1.4" stroke-linecap="round">
-        <path d="M8 46 C8 22, 22 8, 46 8"/><path d="M14 28 L8 20 M19 21 L14 12 M27 15 L24 7"/>
-        <circle cx="11" cy="36" r="2.2" fill="#A6423A" stroke="none"/><circle cx="36" cy="11" r="2.2" fill="#A6423A" stroke="none"/>
-        <path d="M48 16 L50 21 L55 23 L50 25 L48 30 L46 25 L41 23 L46 21 Z" stroke="#A6423A" stroke-width="1.2"/>
-      </svg>
-      <svg class="hol-corner tr" viewBox="0 0 60 60" fill="none" stroke="#2D5A4C" stroke-width="1.4" stroke-linecap="round">
-        <path d="M8 46 C8 22, 22 8, 46 8"/><path d="M14 28 L8 20 M19 21 L14 12 M27 15 L24 7"/>
-        <circle cx="11" cy="36" r="2.2" fill="#A6423A" stroke="none"/><circle cx="36" cy="11" r="2.2" fill="#A6423A" stroke="none"/>
-      </svg>
-      <svg class="hol-corner bl" viewBox="0 0 60 60" fill="none" stroke="#2D5A4C" stroke-width="1.4" stroke-linecap="round">
-        <path d="M8 46 C8 22, 22 8, 46 8"/><circle cx="15" cy="27" r="2" fill="#A6423A" stroke="none"/>
-      </svg>
-      <svg class="hol-corner br" viewBox="0 0 60 60" fill="none" stroke="#2D5A4C" stroke-width="1.4" stroke-linecap="round">
-        <path d="M8 46 C8 22, 22 8, 46 8"/><circle cx="15" cy="27" r="2" fill="#A6423A" stroke="none"/>
-      </svg>
-
-      <div class="holiday-banner">
-        <img src="assets/gallery/scene-xmas-1.jpg" alt="Two dogs by a Christmas fireplace wearing HAFOD holiday elbow sleeves with clip-on plush charms" loading="lazy">
-        <div class="holiday-banner-copy">
-          <span class="hol-pill">Q4 Holiday &amp; Gifting Capsule</span>
-          <h3>Christmas Woodland Collection &amp; Clip-On Charm Bar</h3>
-          <p>Designed for Q4 retail tables and holiday gift bundles. Our woodland pine &amp; brick-red sleeves have already achieved strong repeat retail sell-through at $45+ USD in North America — and pair with 14 interchangeable clip-on plush charms for effortless basket upsells.</p>
-        </div>
-      </div>
-
-      <div class="tier-header" style="margin-bottom:14px">
-        <div class="tier-title">
-          <h3>Christmas Elbow Sleeves</h3>
-          <span class="tag xmas">3 Woodland Prints · L–3XL</span>
-        </div>
-      </div>
-      <div class="grid" id="grid-sleeve-xmas"></div>
-
-      <!-- 14 Plush Charms Upsell Bar -->
-      <div class="charms-box">
-        <div class="charms-head">
+        <div class="measure-item">
+          <svg viewBox="0 0 260 250" role="img" aria-label="Dog shirt and suit measurement diagram">
+            <path d="M54 78 L72 52 L90 62 L98 86 L192 88 Q212 90 214 110 L210 198 L192 198 L192 142 L116 142 L114 202 L94 202 L94 146 Q72 140 68 112 L52 94 Z" fill="rgba(166,242,80,0.10)" stroke="#A6F250" stroke-width="1.8"/>
+            <ellipse cx="88" cy="84" rx="18" ry="22" transform="rotate(-28 88 84)" fill="none" stroke="#FFA070" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <text x="44" y="56" font-family="Jost,sans-serif" font-size="13" fill="#FFA070">N</text>
+            <ellipse cx="122" cy="116" rx="12" ry="30" fill="none" stroke="#FFA070" stroke-width="1.6" stroke-dasharray="4 3"/>
+            <text x="116" y="166" font-family="Jost,sans-serif" font-size="13" fill="#FFA070">G</text>
+            <line x1="98" y1="74" x2="196" y2="76" stroke="#A6F250" stroke-width="1.8"/>
+          </svg>
           <div>
-            <h4 style="font-size:16px">Seasonal Basket Booster · 14 Clip-On Holiday Plush Charms</h4>
-            <p style="font-size:13px;color:var(--sub)">Clips onto any HAFOD sleeve, collar or harness. Wholesale solo by motif or pre-packed in <b>3-pc / 5-pc holiday blind packs</b> (pure white-BG photos, zero Chinese text).</p>
-          </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap">
-            <button type="button" class="btn sm ghost" data-open="holiday-charms">View Charm Specs</button>
-            <button type="button" class="btn sm" data-quote="holiday-charms">+ Add Charms Line to Quote</button>
+            <h3>Shirts, Hoodies &amp; Four-Leg</h3>
+            <ol>
+              <li><b>G · Chest Girth (Primary)</b> — Deepest part of ribcage right behind front legs.</li>
+              <li><b>N · Neck Girth</b> — Base of neck where a collar naturally rests.</li>
+              <li><b>Back Length</b> — Base of neck to mid-ribcage (Half-Shirts) or tail base (Hoodies, Vests &amp; 4-Leg).</li>
+            </ol>
           </div>
         </div>
-        <div class="charms-strip" id="charms-strip"></div>
       </div>
 
-      <!-- Cross-Category Matching Christmas Shirts -->
-      <div class="cross-strip">
-        <div style="font-size:13.2px;color:var(--ink)">
-          <b>Coordinated Holiday Half-Body Elbow Shirts</b> — Build a complete Q4 multi-silhouette display:
-        </div>
-        <div class="cross-cards">
-          <div class="mini-link-card" data-open="peace-fox-suit">
-            <img src="assets/suits/worn-peace-fox-suit-1.jpg" alt="Peace Fox Shirt">
-            <div><b>Peace Fox Shirt</b><small>100% Cotton Double-Knit · Limited Roll</small></div>
-          </div>
-          <div class="mini-link-card" data-open="no-sleigh">
-            <img src="assets/suits/no-sleigh.jpg" alt="No Sleigh Today Shirt">
-            <div><b>No Sleigh Today Shirt</b><small>Silky Korean-Linen Mesh · 3XL–9XL</small></div>
-          </div>
-        </div>
+      <div class="fit-callout">
+        <b>Fit Science — Guide Customers NOT to Oversize:</b> A dog’s elbow joint sits high near the chest line (not mid-leg). Choosing an oversized garment drops the collar and chest panel, pushing the internal 3D pad below the elbow joint. Always recommend a <b>proper chest fit with slight breathing room — neither baggy nor tight</b>.
       </div>
+
+      <div class="spec-block">
+        <h3>01 · Gen-2 Elbow Sleeves — Dimensions &amp; Per-Pair Shipping Weights</h3>
+        <table class="hairline-table">
+          <thead>
+            <tr><th>Size</th><th>Short Length</th><th>Long (+5 cm)</th><th>Limb Girth (B)</th><th>Cuff (C)</th><th>Reference Weight</th><th>Pair Wt (Short / Long)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>L</b></td><td>22 cm / 8.5 in</td><td>—</td><td>20 cm / 8 in</td><td>15 cm / 6 in</td><td>7.5–11 kg / 16–24 lbs</td><td>70 g / —</td></tr>
+            <tr><td><b>XL</b></td><td>28 cm / 11 in</td><td>33 cm / 13 in</td><td>26 cm / 10 in</td><td>18 cm / 7 in</td><td>10–20 kg / 22–44 lbs</td><td>83 g / 93 g</td></tr>
+            <tr><td><b>2XL</b></td><td>33 cm / 13 in</td><td>38 cm / 15 in</td><td>28 cm / 11 in</td><td>22 cm / 8.5 in</td><td>20–40 kg / 44–88 lbs</td><td>100 g / 114 g</td></tr>
+            <tr><td><b>3XL</b></td><td>36 cm / 14 in</td><td>41 cm / 16 in</td><td>32 cm / 12.5 in</td><td>24 cm / 9.5 in</td><td>40–50 kg / 88–110 lbs</td><td>109 g / 130 g</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:12px;color:var(--muted);margin-top:8px">Manual measurement ±2–3 cm. Packed weight includes clear zip polybag (39 × 28 cm, 7.7 g; ±5–8% fabric lot tolerance).</p>
+      </div>
+
+      <div class="spec-block" id="suits-sizing">
+        <h3>02 &amp; 03 · Half-Body Elbow Shirts &amp; Full-Length Elbow Hoodies (3XL–9XL)</h3>
+        <table class="hairline-table">
+          <thead>
+            <tr><th>Size</th><th>Neck Girth</th><th>Chest Girth (Primary)</th><th>Half-Body Back Panel</th><th>Reference Dog Weight</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>3XL</b></td><td>30–36 cm / 12–14 in</td><td>58 cm / 23 in</td><td>18 cm / 7 in</td><td>7.5–10 kg / 16–22 lbs</td></tr>
+            <tr><td><b>4XL</b></td><td>35–40 cm / 14–15.5 in</td><td>65 cm / 25.5 in</td><td>22 cm / 8.5 in</td><td>10–14 kg / 22–31 lbs</td></tr>
+            <tr><td><b>5XL</b></td><td>40–50 cm / 15.5–19.5 in</td><td>72 cm / 28.5 in</td><td>23 cm / 9 in</td><td>14–20 kg / 31–44 lbs</td></tr>
+            <tr><td><b>6XL</b></td><td>46–56 cm / 18–22 in</td><td>80 cm / 31.5 in</td><td>24 cm / 9.5 in</td><td>20–27.5 kg / 44–61 lbs</td></tr>
+            <tr><td><b>7XL</b></td><td>50–60 cm / 19.5–23.5 in</td><td>88 cm / 34.5 in</td><td>25 cm / 10 in</td><td>27.5–37.5 kg / 61–83 lbs</td></tr>
+            <tr><td><b>8XL</b></td><td>55–65 cm / 21.5–25.5 in</td><td>95 cm / 37.5 in</td><td>26 cm / 10 in</td><td>37.5–45 kg / 83–99 lbs</td></tr>
+            <tr><td><b>9XL</b></td><td>60–68 cm / 23.5–27 in</td><td>108 cm / 42.5 in</td><td>27 cm / 10.5 in</td><td>45–50 kg / 99–110 lbs</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:12px;color:var(--muted);margin-top:8px">Full-length hoodies share the same 3XL–9XL chest &amp; weight brackets with full neck-to-tail torso length. For Korean-Linen shirts (zero vertical stretch), size up if near upper limit.</p>
+      </div>
+
+      <div class="spec-block" id="vests-sizing">
+        <h3>04A · Gen-3 Dry-Touch Ice-Silk Cooling Vests (3XL–9XL)</h3>
+        <table class="hairline-table">
+          <thead>
+            <tr><th>Size</th><th>Neck Girth</th><th>Chest Girth</th><th>Back Length</th><th>Reference Dog Weight</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>3XL</b></td><td>38 cm / 15 in</td><td>56 cm / 22 in</td><td>36 cm / 14 in</td><td>8–10 kg / 18–22 lbs</td></tr>
+            <tr><td><b>4XL</b></td><td>42 cm / 16.5 in</td><td>64 cm / 25 in</td><td>43 cm / 17 in</td><td>10–13 kg / 22–29 lbs</td></tr>
+            <tr><td><b>5XL</b></td><td>46 cm / 18 in</td><td>72 cm / 28.5 in</td><td>50 cm / 19.5 in</td><td>13–20 kg / 29–44 lbs</td></tr>
+            <tr><td><b>6XL</b></td><td>50 cm / 19.5 in</td><td>80 cm / 31.5 in</td><td>55 cm / 21.5 in</td><td>20–30 kg / 44–66 lbs</td></tr>
+            <tr><td><b>7XL</b></td><td>54 cm / 21.5 in</td><td>88 cm / 34.5 in</td><td>60 cm / 23.5 in</td><td>29–39 kg / 64–86 lbs</td></tr>
+            <tr><td><b>8XL</b></td><td>60 cm / 23.5 in</td><td>98 cm / 38.5 in</td><td>65 cm / 25.5 in</td><td>39–44 kg / 86–97 lbs</td></tr>
+            <tr><td><b>9XL</b></td><td>68 cm / 27 in</td><td>110 cm / 43.5 in</td><td>71 cm / 28 in</td><td>44–50 kg / 97–110 lbs</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="spec-block" id="fourleg-sizing">
+        <h3>04B · Four-Leg Suits — Cotton Joint-Padded vs. Ice-Silk Cooling (3XL–8XL)</h3>
+        <table class="hairline-table">
+          <thead>
+            <tr><th>Size</th><th>Cotton / Ice-Silk Neck</th><th>Cotton / Ice-Silk Chest</th><th>Back Length (Both Lines)</th><th>Reference Dog Weight</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><b>3XL</b></td><td>38 cm / 37 cm</td><td>57 / 56 cm (22.5 / 22 in)</td><td>38–43 cm / 15–17 in</td><td>9–12 kg / 20–26 lbs</td></tr>
+            <tr><td><b>4XL</b></td><td>42 cm / 42 cm</td><td>65 / 64 cm (25.5 / 25 in)</td><td>44–50 cm / 17.5–19.5 in</td><td>12–16 kg / 26–35 lbs</td></tr>
+            <tr><td><b>5XL</b></td><td>46 cm / 47 cm</td><td>73 / 72 cm (28.5 in)</td><td>48–55 cm / 19–21.5 in</td><td>16–22.5 kg / 35–50 lbs</td></tr>
+            <tr><td><b>6XL</b></td><td>50 cm / 52 cm</td><td>81 / 80 cm (32 / 31.5 in)</td><td>53–60 cm / 21–23.5 in</td><td>21.5–30 kg / 47–66 lbs</td></tr>
+            <tr><td><b>7XL</b></td><td>55 cm / 57 cm</td><td>89 / 88 cm (35 / 34.5 in)</td><td>57–65 cm / 22.5–25.5 in</td><td>30–37.5 kg / 66–83 lbs</td></tr>
+            <tr><td><b>8XL</b></td><td>59 cm / 62 cm</td><td>97 / 96 cm (38 in)</td><td>62–70 cm / 24.5–27.5 in</td><td>36–45 kg / 79–99 lbs</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:12px;color:var(--muted);margin-top:8px">Cotton 4-leg has light stretch (size up if at top of range). Ice-silk 4-leg has high 4-way stretch (short-coated dogs stay in size even +2–3 cm over chest; fluffy double coats size up one).</p>
+      </div>
+
+      <!-- Sanitary-Pants Care Hangtag Homage -->
+      <div class="hangtag-care-card" aria-label="Care and retail compliance">
+        <div class="hangtag-care-head">
+          <h3>Care Guide</h3>
+          <div>4 RULES · WASHING &amp; COMPLIANCE</div>
+        </div>
+        <div class="hangtag-icons">
+          <div>
+            <div class="ht-ico-circle"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14M7.5 7.5l9 9M16.5 7.5l-9 9"/></svg></div>
+            <h4>Cold Water ≤ 30°C</h4>
+            <p>Gentle neutral detergent</p>
+          </div>
+          <div>
+            <div class="ht-ico-circle"><svg viewBox="0 0 24 24"><path d="M4 10c3-2 5 2 8 0s5 2 8 0M4 15c3-2 5 2 8 0s5 2 8 0"/></svg></div>
+            <h4>Hand Wash</h4>
+            <p>Fasten straps before wash</p>
+          </div>
+          <div>
+            <div class="ht-ico-circle"><svg viewBox="0 0 24 24"><circle cx="12" cy="10" r="3.5"/><path d="M6 17h12"/></svg></div>
+            <h4>Dry Flat in Shade</h4>
+            <p>Signed fiber &amp; origin docs supplied</p>
+          </div>
+          <div>
+            <div class="ht-ico-circle forbid"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M6.5 17.5L17.5 6.5"/></svg></div>
+            <h4 style="color:var(--coral)">No Heat / No Iron</h4>
+            <p>Do not tumble dry or iron 3D pad</p>
+          </div>
+        </div>
+        <div class="hangtag-foot-motto">CARE FOR LONG · LOVE LASTS</div>
+      </div>
+
     </div>
+  </section>
+</div>
 
-    <!-- 01D Lunar New Year Red & Gold -->
-    <div class="cny-box">
-      <div class="tier-header" style="margin-bottom:14px">
+<!-- =====================================================================
+     VIEW 04 · WHOLESALE, REAL DOGS ARCHIVE & FAQ
+     ===================================================================== -->
+<div class="ed-view" id="view-wholesale">
+  <section class="spec-section">
+    <div class="wrap">
+      <div class="eyebrow">Transparent Studio Terms</div>
+      <h2 style="font-size:30px">Wholesale Flow, Neutral Pack &amp; ODM</h2>
+      <div class="ws-grid">
+        <div class="ws-steps">
+          <div class="ws-step"><div class="snum">01</div><div><h3>Low Wholesale MOQ &amp; Paid Samples</h3><p><b>6 pcs per design</b> (mix sizes freely) or <b>10 pcs mixed</b> across styles. Standard paid sample orders welcome — both include free domestic China delivery to your forwarder warehouse.</p></div></div>
+          <div class="ws-step"><div class="snum">02</div><div><h3>24h Quotation &amp; T/T USD Settlement</h3><p>Tiered USD wholesale sheet, live stock counts, and Proforma Invoice within 24h (GMT+8). Payment via bank transfer (T/T in USD: 100% prior to dispatch for stock; 30% deposit / 70% before dispatch for MTO).</p></div></div>
+          <div class="ws-step"><div class="snum">03</div><div><h3>48h Stock Dispatch · 4–5 Wk Custom ODM</h3><p>In-stock items ship within <b>2 business days (48h)</b>. Custom prints, private-label sewn-in tags, or MTO runs start at <b>60 pcs/design (up to 2 colorways)</b>.</p></div></div>
+          <div class="ws-step"><div class="snum">04</div><div><h3>Delivered Free to Your China Freight Forwarder</h3><p>Neutral clear zip polybags with size-only sticker (zero Chinese text), scale-documented weights, carton dimensions, HS guidance, and clean photo/video media kit.</p></div></div>
+        </div>
         <div>
-          <div class="tier-title">
-            <h3>1D · Lunar New Year — Crimson &amp; Gold Capsule</h3>
-            <span class="tag cny">2 Sleeve Prints · L–3XL</span>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+            <figure><img src="assets/gallery/pack-pair.jpg" alt="Neutral zip polybag packaging" style="border-radius:3px;aspect-ratio:4/3;object-fit:cover"><figcaption style="font-size:12px;color:var(--muted);margin-top:6px">Neutral clear zip polybag — barcode ready</figcaption></figure>
+            <figure><img src="assets/gallery/pack-weighed.jpg" alt="Packed pair weighed on scale" style="border-radius:3px;aspect-ratio:4/3;object-fit:cover"><figcaption style="font-size:12px;color:var(--muted);margin-top:6px">Scale-documented weights per size</figcaption></figure>
           </div>
-          <p class="tier-desc">Auspicious koi and deer illustrations for Lunar New Year gift tables and multicultural pet boutiques. Coordinates with our <a href="#hoodies">Fortune Deer &amp; Lucky Koi Full-Length Sweatshirts</a>.</p>
         </div>
       </div>
-      <div class="grid" id="grid-sleeve-cny"></div>
     </div>
+  </section>
 
-  </div>
-</section>
+  <section class="spec-section">
+    <div class="wrap">
+      <div class="eyebrow">Unretouched Fit Archive</div>
+      <h2 style="font-size:26px">Proven Across Medium &amp; Large Breeds</h2>
+      <div class="dogs-grid">
+        <figure><img src="assets/gallery/fit-golden-ice-leopard.jpg" alt="Golden Retriever in Ice Leopard sleeves" loading="lazy"><figcaption>Golden · Ice Leopard</figcaption></figure>
+        <figure><img src="assets/gallery/fit-malamute-snowman.jpg" alt="Alaskan Malamute in Snowman sleeves" loading="lazy"><figcaption>Malamute · Snowman</figcaption></figure>
+        <figure><img src="assets/gallery/fit-bernese-sleeves.jpg" alt="Bernese Mountain Dog in sleeves" loading="lazy"><figcaption>Bernese · Sleeves</figcaption></figure>
+        <figure><img src="assets/gallery/fit-husky-stocking.jpg" alt="Siberian Husky in Christmas Stocking sleeves" loading="lazy"><figcaption>Husky · Stocking</figcaption></figure>
+        <figure><img src="assets/gallery/fit-tricolor-collie-sleeves.jpg" alt="Border Collie in sleeves" loading="lazy"><figcaption>Collie · Sleeves</figcaption></figure>
+        <figure><img src="assets/gallery/fit-akita-peace-fox.jpg" alt="Akita in Peace Fox sleeves" loading="lazy"><figcaption>Akita · Peace Fox</figcaption></figure>
+        <figure><img src="assets/gallery/fit-chow-fortune-deer.jpg" alt="Chow mix in Fortune Deer XL" loading="lazy"><figcaption>Chow mix · XL</figcaption></figure>
+        <figure><img src="assets/gallery/fit-mixed-fortune-deer.jpg" alt="Mixed breed in Fortune Deer XL" loading="lazy"><figcaption>Mixed · XL</figcaption></figure>
+        <figure><img src="assets/gallery/fit-collie-lucky-koi.jpg" alt="Border Collie in Lucky Koi XL" loading="lazy"><figcaption>Collie · Koi XL</figcaption></figure>
+        <figure><img src="assets/gallery/fit-labrador-ruffle.jpg" alt="Labrador in 3XL sleeves" loading="lazy"><figcaption>Labrador · 3XL</figcaption></figure>
+        <figure><img src="assets/gallery/fit-samoyed-breezy-elephant-7xl.jpg" alt="Samoyed in Breezy Elephant 7XL" loading="lazy"><figcaption>Samoyed · 7XL</figcaption></figure>
+        <figure><img src="assets/gallery/fit-shiba-slow-beat-8xl.jpg" alt="Shiba mix in Slow Beat 8XL" loading="lazy"><figcaption>Shiba mix · 8XL</figcaption></figure>
+      </div>
+      <p style="font-size:12px;color:var(--muted);margin-top:10px">Note: A few photos above show archived past-season prints; refer to the Collection tab for active wholesale designs.</p>
+    </div>
+  </section>
 
-<!-- ==================== 02 · HALF-BODY ELBOW SHIRTS ==================== -->
-<section id="suits" class="band-alt">
+  <section class="spec-section" style="border-bottom:none">
+    <div class="wrap">
+      <div class="eyebrow">FAQ</div>
+      <h2 style="font-size:26px">Wholesale &amp; ODM FAQ</h2>
+      <div class="ed-faq">
+        <details><summary>What is your minimum order quantity (MOQ)?</summary><p>For stocked designs, our wholesale MOQ is <b>6 pieces per style</b> (sizes/colorways can be mixed) or <b>10 pieces mixed across the catalog</b>. For custom prints or made-to-order restock runs, MOQ is <b>60 pieces per design</b> (splittable across up to 2 colorways).</p></details>
+        <details><summary>Can we order samples first?</summary><p>Yes — standard paid sample orders are welcome so your team can evaluate fabric handfeel, 3-layer pad rebound, and breed fit firsthand. Domestic delivery to your designated freight forwarder warehouse in China is included free of charge.</p></details>
+        <details><summary>Do you offer custom prints or private-label woven labels?</summary><p>Yes. As an original design studio with dual production lines, we engineer custom prints on any of our proven garment blocks (60 pcs/design MOQ, ~4–5 weeks) and sew in buyer-supplied brand &amp; care labels. Buyer acts as importer of record; we supply signed fiber-content declarations and care guidance.</p></details>
+        <details><summary>Which dog breeds and weights do your patterns fit?</summary><p>Our size systems cover regular-proportioned medium and large dogs from <b>7.5 kg to 50 kg (16–110 lbs)</b> — including Border Collies, Spaniels, Australian Shepherds, Golden Retrievers, Labradors, Huskies, Standard Poodles, German Shepherds, Samoyeds, Malamutes, and Bernese Mountain Dogs. Patterns are not graded for specialty proportions (French Bulldogs, Corgis, Sighthounds) or giant breeds over 50 kg.</p></details>
+        <details><summary>Can we use your photos and videos on our Shopify, Amazon, or boutique social channels?</summary><p>Yes — wholesale partners receive full usage rights to our watermark-free white-background photos, worn lookbooks, and clean studio/field product videos ready for direct storefront embedding or local-language localization.</p></details>
+        <details><summary>How are the Holiday Clip-On Plush Charms wholesaled?</summary><p>All 14 Christmas plush charm motifs can be ordered individually by design or pre-assorted in ready-to-sell 3-pc and 5-pc holiday blind packs — an easy high-margin add-on alongside sleeves or shirts.</p></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Shared Studio Inquiry Card -->
+<section id="contact" class="ed-inquiry-band">
   <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Category 02 · Zero-Slip Front Bodice · 3XL–9XL</div>
-        <h2>Half-Body Elbow Shirts — Graded by Fabric &amp; Season</h2>
-        <p class="sec-sub">Engineered for sleek short-coated breeds (Labradors, Vizslas, Pointers) and active dogs: the integrated front chest panel stops shoulder straps from sliding, while the cropped half-back hem keeps the lower torso uncovered and cool. Organized by fiber composition and fabric structure across 4 tiers.</p>
-      </div>
-    </div>
-
-    <!-- Tier 2A: All 4 Lightweight 100% Cotton Summer Shirts -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>2A · Summer Lightweight Breathable 100% Cotton</h3>
-            <span class="tag ice">100% Cotton · Eyelet Mesh &amp; Sheer Gauze · 4 Designs</span>
-          </div>
-          <p class="tier-desc">All four summer lightweight designs are crafted from <b>100% Cotton (Class-A infant-grade)</b> with soft ribbed trim and built-in Cooling-Silk + 3D sandwich elbow pads: <b>Open-Work Cotton Eyelet Mesh</b> (<i>Chill Bunny, Breezy Elephant</i>) for maximum high-summer airflow, and <b>Sheer Jacquard Cotton Gauze</b> (<i>Grow Wild, Slow Beat</i> — sheer enough to see a hand silhouette through, tightly spun so stiff short hairs resist poking out).</p>
-        </div>
-        <div class="weight-meter">
-          <span>Weight 1/4 · Summer 100% Cotton</span>
-          <span class="meter-bars ice"><i class="on"></i><i></i><i></i><i></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-shirt-summer-cotton"></div>
-    </div>
-
-    <!-- Tier 2B: Silky Korean-Linen Fine Mesh (100% Polyester · Self-Bound Trim) -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>2B · Silky Korean-Linen Fine Mesh · Self-Bound Trim</h3>
-            <span class="tag brand">Non-Cling Silky Drape · 2 Designs</span>
-          </div>
-          <p class="tier-desc">Distinct fiber &amp; construction from our cotton knits: <b>Gen-2 Korean-Linen Fine Mesh (100% Polyester)</b> combines a chiffon-smooth, fur-repelling drape with crisp breathability and ultralight <b>self-fabric bound edges</b> at collar, cuffs and hem. <i>Fit note: horizontal micro-stretch only (zero vertical stretch) — size up if between sizes.</i></p>
-        </div>
-        <div class="weight-meter">
-          <span>Weight 1.5/4 · Spring / Summer</span>
-          <span class="meter-bars"><i class="on"></i><i class="on"></i><i></i><i></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-shirt-linen"></div>
-    </div>
-
-    <!-- Tier 2C -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>2C · All-Season T-Shirt Cotton Jersey · Pad-Visible Sleeve</h3>
-            <span class="tag warm">1:1 Pad-Visible Block · 2 Designs</span>
-          </div>
-          <p class="tier-desc">Soft combed cotton jersey (95% cotton / 5% spandex on <i>Foxy Fables</i>; 100% cotton on <i>Whale of a Tale</i>). The solid color-block raglan sleeve visually marks the exact boundaries of the internal wrap-around pad — making retail staff demos effortless.</p>
-        </div>
-        <div class="weight-meter">
-          <span>Weight 2/4 · Year-Round</span>
-          <span class="meter-bars"><i class="on"></i><i class="on"></i><i></i><i></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-shirt-jersey"></div>
-    </div>
-
-    <!-- Tier 2D -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>2D · Spring/Fall Midweight 100% Cotton Double-Knit</h3>
-            <span class="tag brand">Structured Cotton · 3 Designs</span>
-          </div>
-          <p class="tier-desc">Substantial 100% cotton printed double-knit with ribbed collar, cuffs and hem — higher abrasion resistance for spring, autumn, and indoor air-conditioned floors.</p>
-        </div>
-        <div class="weight-meter">
-          <span>Weight 3/4 · Spring / Fall</span>
-          <span class="meter-bars"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-shirt-cotton"></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ==================== 03 · FULL-LENGTH ELBOW HOODIES ==================== -->
-<section id="hoodies">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Category 03 · Full Neck-to-Tail Torso Warmth · 3XL–9XL</div>
-        <h2>Full-Length Elbow Sweatshirts &amp; Winter Suits</h2>
-        <p class="sec-sub">Separated from our half-body shirts: these garments cover the entire back from collar to tail base while integrating hidden front-elbow joint pads inside both sleeves — graded across 3 warmth levels.</p>
-      </div>
-    </div>
-
-    <!-- Tier 3A -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>3A · Early-Autumn Midweight Cotton Double-Knit</h3>
-            <span class="tag cny">Festive Tailoring · 2 Designs</span>
-          </div>
-          <p class="tier-desc">Full-length 100% cotton double-knit sweatshirts featuring gold contrast piping (<i>Fortune Deer</i>) and yarn-dyed speckled contrast sleeves (<i>Lucky Koi</i>).</p>
-        </div>
-        <div class="weight-meter">
-          <span>Warmth 2/3 · Early Autumn</span>
-          <span class="meter-bars warm"><i class="on"></i><i class="on"></i><i></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-hoodie-cny"></div>
-    </div>
-
-    <!-- Tier 3B -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>3B · Fall/Winter Soft-Brushed Cotton + Upgraded High-Density Pad</h3>
-            <span class="tag warm">Low Fur-Cling · Thickest Pad Core · 2 Designs</span>
-          </div>
-          <p class="tier-desc">Lightly brushed exterior retains cozy warmth while <b>resisting dog-hair cling far better than polar fleece</b>; clean unbrushed combed-cotton interior prevents coat static. Equipped with our <b>upgraded high-density 3D elbow pad core</b>.</p>
-        </div>
-        <div class="weight-meter">
-          <span>Warmth 2.5/3 · Fall / Winter</span>
-          <span class="meter-bars warm"><i class="on"></i><i class="on"></i><i class="on"></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-hoodie-brushed"></div>
-    </div>
-
-    <!-- Tier 3C -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>3C · Deep-Winter 3-Layer Quilted Air-Knit · Scalloped Cuff</h3>
-            <span class="tag warm">Maximum Insulation · 2 Designs</span>
-          </div>
-          <p class="tier-desc">Three-layer quilted air-pocket cotton knit locks in warmth on freezing walks and unheated stone floors, finished with signature scalloped cuffs and breathable Cooling-Silk elbow interiors.</p>
-        </div>
-        <div class="weight-meter">
-          <span>Warmth 3/3 · Deep Winter</span>
-          <span class="meter-bars warm"><i class="on"></i><i class="on"></i><i class="on"></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-hoodie-winter"></div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ==================== 04 · FOUR-LEG & DRY-COOL SERIES ==================== -->
-<section id="fourleg" class="band-alt">
-  <div class="wrap">
-    <div class="sec-head" id="vests">
-      <div>
-        <div class="sec-eyebrow">Category 04 · Full-Body Coverage &amp; Summer UV Cooling</div>
-        <h2>Four-Leg Suits &amp; Dry-Touch Ice-Silk Series</h2>
-        <p class="sec-sub">Split clearly by function: all-season joint-padded cotton four-leg suits (with separate Male &amp; Female belly cuts) vs. summer UPF50+ dry-touch ice-silk cooling wear.</p>
-      </div>
-    </div>
-
-    <!-- Line 4A -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>4A · All-Season 4-Leg Joint-Padded Cotton Suits</h3>
-            <span class="tag brand">Male &amp; Female Cuts · 3XL–8XL (9–45 kg)</span>
-          </div>
-          <p class="tier-desc">100% cotton printed back + 95% cotton / 5% spandex cool-touch legs. <b>Anatomical Dual-Zone Padding:</b> cushions front elbows PLUS hind-leg lower-front &amp; lateral resting contact zones when dogs lie down — <b>intentionally clearing the hock joint</b> so stride stays 100% natural. Separate open-belly Male and full-belly Female cuts.</p>
-        </div>
-      </div>
-      <div class="grid" id="grid-fourleg-cotton"></div>
-    </div>
-
-    <!-- Line 4B -->
-    <div class="tier-block">
-      <div class="tier-header">
-        <div>
-          <div class="tier-title">
-            <h3>4B · Summer UPF50+ Dry-Touch Ice-Silk Series (4-Leg Suit &amp; Raglan Vests)</h3>
-            <span class="tag ice">Dry-Cooling · Never Soak in Water</span>
-          </div>
-          <p class="tier-desc">80% nylon / 20% spandex ice-silk knit. Unlike traditional evaporative wet vests that trap warm dampness in dense double coats, HAFOD Ice-Silk delivers <b>instant dry contact cooling</b> right out of the bag. Raglan vests feature cap sleeves (hiding fluffy armpit tufts &amp; preventing slip) plus a tummy-cinch hem.</p>
-        </div>
-        <div class="weight-meter">
-          <span>UPF 50+ · High 4-Way Stretch</span>
-          <span class="meter-bars ice"><i class="on"></i><i></i><i></i><i></i></span>
-        </div>
-      </div>
-      <div class="grid" id="grid-cooling-line"></div>
-    </div>
-
-    <!-- Category 05 Collapsible Secondary Drawer -->
-    <div id="more" style="margin-top:36px">
-      <details class="drawer">
-        <summary>
-          <span>05 · Additional Studio Pieces — Little Sakura Floral Set &amp; Gen-2 Female Care</span>
-          <span class="drawer-hint">Click to Expand (4 SKUs)</span>
-        </summary>
-        <p class="tier-desc" style="margin-bottom:16px">Complementary non-padded boutique pieces from our studio: coordinated floral dresses/shirts graded up to 9XL for medium–large dogs, plus soft Moon-Blue sanitary pants (3XL–8XL).</p>
-        <div class="grid" id="grid-more-lifestyle"></div>
-      </details>
-    </div>
-
-  </div>
-</section>
-
-<!-- ==================== 3-LAYER PAD ANATOMY & ERGONOMICS ==================== -->
-<section id="materials">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Inside the Construction</div>
-        <h2>3-Layer Joint Pad Anatomy &amp; Canine Ergonomics</h2>
-        <p class="sec-sub">Why pet parents replace bulky velcro rehab braces with HAFOD: cushioning core sealed in the middle, smooth heat-dissipating Cooling-Silk against the skin. (Everyday comfort &amp; protective apparel, not a medical device.)</p>
-      </div>
-    </div>
-
-    <div class="anatomy-grid">
-      <!-- Exploded 3-Layer Linear SVG -->
-      <svg viewBox="0 0 460 270" role="img" aria-label="Exploded 3-layer elbow pad diagram" style="width:100%;max-width:450px;margin:0 auto">
-        <rect width="460" height="270" rx="14" fill="#F4F6F4"/>
-        <!-- Layer 1 Top -->
-        <polygon points="70,62 245,32 390,62 215,92" fill="#FFFFFF" stroke="#2D5A4C" stroke-width="2"/>
-        <text x="24" y="44" font-family="JetBrains Mono,monospace" font-size="11" font-weight="600" fill="#2D5A4C">01 OUTER</text>
-        <text x="210" y="67" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11.5" font-weight="700" fill="#1E2623">Class-A 100% Cotton Shell</text>
-
-        <!-- Layer 2 Middle Core -->
-        <polygon points="70,132 245,102 390,132 215,162" fill="#F6E9E7" stroke="#A6423A" stroke-width="2.2"/>
-        <path d="M115,132 L130,124 L145,135 L160,125 L175,136 L190,126 L205,137 L220,127 L235,138 L250,128 L265,138 L280,128 L295,137 L310,127 L325,135" fill="none" stroke="#A6423A" stroke-width="1.5" stroke-dasharray="3 2"/>
-        <text x="24" y="116" font-family="JetBrains Mono,monospace" font-size="11" font-weight="600" fill="#A6423A">02 CORE</text>
-        <text x="232" y="152" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11" font-weight="700" fill="#A6423A">Encased 3D Cushioning Mesh</text>
-
-        <!-- Layer 3 Inner Skin Contact -->
-        <polygon points="70,202 245,172 390,202 215,232" fill="#E3EFF2" stroke="#2E6472" stroke-width="2"/>
-        <circle cx="170" cy="200" r="1.6" fill="#2E6472"/><circle cx="195" cy="196" r="1.6" fill="#2E6472"/><circle cx="220" cy="202" r="1.6" fill="#2E6472"/><circle cx="245" cy="198" r="1.6" fill="#2E6472"/><circle cx="270" cy="204" r="1.6" fill="#2E6472"/>
-        <text x="24" y="188" font-family="JetBrains Mono,monospace" font-size="11" font-weight="600" fill="#2E6472">03 SKIN</text>
-        <text x="230" y="218" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-size="11.5" font-weight="700" fill="#1E2623">Micro-Porous Cooling-Silk</text>
-        <text x="230" y="254" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="#57635E">↑ Contacts dog’s elbow skin &amp; calluses (smooth, breathable, never stuffy)</text>
-      </svg>
-
-      <div class="layer-list">
-        <div class="layer-card">
-          <h4>01 · Outer Floor-Contact Layer — Class-A Cotton</h4>
-          <p>Infant-grade 100% cotton knit resists hardwood, tile and concrete abrasion quietly without plastic scraping noise.</p>
-        </div>
-        <div class="layer-card core">
-          <h4>02 · Middle Cushion Core — Fully Encased 3D Sandwich Mesh</h4>
-          <p>Elastic 3D sandwich mesh structure absorbs downward body-weight shock and rebounds fast — completely sealed inside the middle layer (with an upgraded high-density core on our Soft-Brushed Sweatshirts).</p>
-        </div>
-        <div class="layer-card skin">
-          <h4>03 · Skin-Contact Layer — Smooth Micro-Porous Cooling-Silk</h4>
-          <p>Silky, low-friction inner face glides gently over existing elbow calluses and bare skin while micro-pores vent joint heat.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- 5 Real Studio Macro Details -->
-    <div class="details-grid">
-      <figure><img src="assets/details/pad-lining.jpg" alt="Cooling-Silk micro-porous inner pad lining" loading="lazy"><figcaption>Micro-porous Cooling-Silk skin layer + lateral wrap coverage</figcaption></figure>
-      <figure><img src="assets/details/pad-thickness.jpg" alt="Caliper measuring 3D pad thickness" loading="lazy"><figcaption>Caliper-verified 3D core cushion thickness</figcaption></figure>
-      <figure><img src="assets/details/quick-buckle.jpg" alt="Side-release buckle" loading="lazy"><figcaption>Fur-safe side-release quick buckle</figcaption></figure>
-      <figure><img src="assets/details/strap-adjust.jpg" alt="Adjustable rubber-core strap" loading="lazy"><figcaption>2 mm rubber-core elastic strap moves with chest</figcaption></figure>
-      <figure><img src="assets/details/cuff.jpg" alt="Narrowed ribbed cuff" loading="lazy"><figcaption>Narrowed ribbed cuff prevents paw stepping</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== ON REAL DOGS ==================== -->
-<section id="ondogs" class="band-alt">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Unretouched Customer &amp; Fit Archive</div>
-        <h2>Proven Across Medium &amp; Large Breeds</h2>
-        <p class="sec-sub">Real everyday fit across Golden Retrievers, Malamutes, Bernese Mountain Dogs, Huskies, Akitas, Labradors, Samoyeds and Border Collies.</p>
-      </div>
-    </div>
-    <div class="fit-grid">
-      <figure><img src="assets/gallery/fit-golden-ice-leopard.jpg" alt="Golden Retriever in Ice Leopard sleeves" loading="lazy"><figcaption>Golden Retriever · Ice Leopard</figcaption></figure>
-      <figure><img src="assets/gallery/fit-malamute-snowman.jpg" alt="Alaskan Malamute in Snowman sleeves" loading="lazy"><figcaption>Alaskan Malamute · Snowman</figcaption></figure>
-      <figure><img src="assets/gallery/fit-bernese-sleeves.jpg" alt="Bernese Mountain Dog in sleeves" loading="lazy"><figcaption>Bernese Mountain Dog · Sleeves</figcaption></figure>
-      <figure><img src="assets/gallery/fit-husky-stocking.jpg" alt="Siberian Husky in Christmas Stocking sleeves" loading="lazy"><figcaption>Siberian Husky · Christmas Stocking</figcaption></figure>
-      <figure><img src="assets/gallery/fit-tricolor-collie-sleeves.jpg" alt="Border Collie in sleeves" loading="lazy"><figcaption>Border Collie · Sleeves</figcaption></figure>
-      <figure><img src="assets/gallery/fit-akita-peace-fox.jpg" alt="Akita in Peace Fox sleeves" loading="lazy"><figcaption>Akita · Peace Fox</figcaption></figure>
-      <figure><img src="assets/gallery/fit-chow-fortune-deer.jpg" alt="Chow mix in Fortune Deer XL" loading="lazy"><figcaption>Chow mix · Fortune Deer · XL</figcaption></figure>
-      <figure><img src="assets/gallery/fit-mixed-fortune-deer.jpg" alt="Mixed breed in Fortune Deer XL" loading="lazy"><figcaption>Mixed breed · Fortune Deer · XL</figcaption></figure>
-      <figure><img src="assets/gallery/fit-collie-lucky-koi.jpg" alt="Border Collie in Lucky Koi XL" loading="lazy"><figcaption>Border Collie · Lucky Koi · XL</figcaption></figure>
-      <figure><img src="assets/gallery/fit-labrador-ruffle.jpg" alt="Labrador in 3XL sleeves" loading="lazy"><figcaption>Labrador · 3XL</figcaption></figure>
-      <figure><img src="assets/gallery/fit-samoyed-breezy-elephant-7xl.jpg" alt="Samoyed in Breezy Elephant 7XL" loading="lazy"><figcaption>Samoyed · Breezy Elephant · 7XL</figcaption></figure>
-      <figure><img src="assets/gallery/fit-shiba-slow-beat-8xl.jpg" alt="Shiba mix in Slow Beat 8XL" loading="lazy"><figcaption>Shiba mix · Slow Beat · 8XL</figcaption></figure>
-    </div>
-    <p class="note">Note: A few photos above show archived past-season prints; refer to the catalog sections above for active wholesale designs.</p>
-  </div>
-</section>
-
-<!-- ==================== SIZING, FIT SCIENCE & CARE ==================== -->
-<section id="sizing">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Technical Specifications</div>
-        <h2>Size Charts, Measurement Guides &amp; Fit Science</h2>
-        <p class="sec-sub">Built for regular-proportioned medium &amp; large dogs <b>7.5–50 kg (16–110 lbs)</b>. Not graded for chondrodystrophic/specialty builds (French Bulldogs, Corgis, Sighthounds) or giant breeds over 50 kg.</p>
-      </div>
-    </div>
-
-    <!-- Dual SVG Measurement Cards -->
-    <div class="measure-grid">
-      <div class="measure-card">
-        <svg viewBox="0 0 260 250" role="img" aria-label="Elbow sleeve measurement diagram">
-          <defs><marker id="arr" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 z" fill="#A6423A"/></marker></defs>
-          <path d="M92 34 Q86 24 100 20 L156 20 Q170 24 164 34 L158 178 Q158 192 148 194 L108 194 Q98 192 98 178 Z" fill="#E3EEEA" stroke="#2D5A4C" stroke-width="2.2"/>
-          <rect x="98" y="194" width="60" height="28" rx="6" fill="#fff" stroke="#2D5A4C" stroke-width="2.2"/>
-          <path d="M100 22 Q68 52 74 96" fill="none" stroke="#2D5A4C" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 8"/>
-          <line x1="196" y1="22" x2="196" y2="220" stroke="#A6423A" stroke-width="1.8" marker-start="url(#arr)" marker-end="url(#arr)"/>
-          <text x="206" y="124" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700" fill="#A6423A">A</text>
-          <ellipse cx="128" cy="96" rx="35" ry="10" fill="none" stroke="#A6423A" stroke-width="1.8" stroke-dasharray="4 3"/>
-          <text x="48" y="100" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700" fill="#A6423A">B</text>
-          <ellipse cx="128" cy="222" rx="31" ry="8" fill="none" stroke="#A6423A" stroke-width="1.8" stroke-dasharray="4 3"/>
-          <text x="48" y="226" font-family="JetBrains Mono,monospace" font-size="14" font-weight="700" fill="#A6423A">C</text>
-        </svg>
-        <div>
-          <h3 style="font-size:16.5px;margin-bottom:6px">Measuring for Sleeves</h3>
-          <ol class="measure-steps">
-            <li><b>B · Limb Circumference (Primary)</b> — Around the widest upper foreleg just below the elbow.</li>
-            <li><b>A · Sleeve Length</b> — Top of shoulder blade down along the front leg to desired cuff point.</li>
-            <li><b>C · Cuff Opening</b> — Ribbed cuff stretches comfortably; match or slightly exceed wrist girth.</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="measure-card">
-        <svg viewBox="0 0 260 250" role="img" aria-label="Dog shirt and suit measurement diagram">
-          <!-- Standing dog silhouette -->
-          <path d="M54 78 L72 52 L90 62 L98 86 L192 88 Q212 90 214 110 L210 198 L192 198 L192 142 L116 142 L114 202 L94 202 L94 146 Q72 140 68 112 L52 94 Z" fill="#E3EEEA" stroke="#2D5A4C" stroke-width="2"/>
-          <!-- N: Neck -->
-          <ellipse cx="88" cy="84" rx="18" ry="22" transform="rotate(-28 88 84)" fill="none" stroke="#A6423A" stroke-width="2" stroke-dasharray="4 3"/>
-          <text x="44" y="56" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#A6423A">N</text>
-          <!-- G: Chest Girth -->
-          <ellipse cx="122" cy="116" rx="12" ry="30" fill="none" stroke="#A6423A" stroke-width="2" stroke-dasharray="4 3"/>
-          <text x="116" y="166" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700" fill="#A6423A">G</text>
-          <!-- L: Back Length -->
-          <line x1="98" y1="74" x2="196" y2="76" stroke="#2D5A4C" stroke-width="2.2"/>
-          <line x1="98" y1="68" x2="98" y2="80" stroke="#2D5A4C" stroke-width="2"/>
-          <line x1="146" y1="68" x2="146" y2="80" stroke="#A6423A" stroke-width="2"/>
-          <line x1="196" y1="70" x2="196" y2="82" stroke="#2D5A4C" stroke-width="2"/>
-          <text x="114" y="64" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="600" fill="#A6423A">Half-Back</text>
-          <text x="166" y="64" font-family="JetBrains Mono,monospace" font-size="10.5" font-weight="600" fill="#2D5A4C">Full-Back</text>
-        </svg>
-        <div>
-          <h3 style="font-size:16.5px;margin-bottom:6px">Measuring for Shirts, Hoodies &amp; 4-Leg</h3>
-          <ol class="measure-steps">
-            <li><b>G · Chest Girth (Primary)</b> — Around the deepest part of the ribcage right behind the front legs.</li>
-            <li><b>N · Neck Girth</b> — Base of the neck where a collar naturally rests.</li>
-            <li><b>Back Length</b> — Base of neck to mid-ribcage (Half-Body Shirts) or base of tail (Hoodies, Vests &amp; 4-Leg).</li>
-          </ol>
-        </div>
-      </div>
-    </div>
-
-    <!-- Fit Science Callout -->
-    <div class="fit-science">
-      <b>Fit Science — Why Retailers Should Guide Customers NOT to Oversize:</b> A dog’s elbow joint sits high up near the chest line (not mid-leg like a human elbow). Choosing an oversized garment causes the collar and chest panel to sag downward, dropping the internal 3D pad <i>below</i> the elbow joint and causing paws to step into cuffs. Always recommend a <b>proper chest fit with slight breathing room — neither baggy nor tight</b>.
-    </div>
-
-    <!-- Table 1: Sleeves + Pair Weights side-by-side or stacked -->
-    <h3 style="font-size:18px;margin:26px 0 10px">01 · Gen-2 Elbow Sleeves — Dimensions &amp; Per-Pair Shipping Weights</h3>
-    <div class="tbl-wrap">
-      <table>
-        <thead>
-          <tr><th>Size</th><th>Short Sleeve Length</th><th>Long (+5 cm) Length</th><th>Limb Circumference (B)</th><th>Cuff Opening (C)</th><th>Reference Weight</th><th>Packed Pair Wt (Short / Long)</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><b>L</b></td><td>22 cm / 8.5 in</td><td>—</td><td>20 cm / 8 in</td><td>15 cm / 6 in</td><td>7.5–11 kg / 16–24 lbs</td><td>70 g / —</td></tr>
-          <tr><td><b>XL</b></td><td>28 cm / 11 in</td><td>33 cm / 13 in</td><td>26 cm / 10 in</td><td>18 cm / 7 in</td><td>10–20 kg / 22–44 lbs</td><td>83 g / 93 g</td></tr>
-          <tr><td><b>2XL</b></td><td>33 cm / 13 in</td><td>38 cm / 15 in</td><td>28 cm / 11 in</td><td>22 cm / 8.5 in</td><td>20–40 kg / 44–88 lbs</td><td>100 g / 114 g</td></tr>
-          <tr><td><b>3XL</b></td><td>36 cm / 14 in</td><td>41 cm / 16 in</td><td>32 cm / 12.5 in</td><td>24 cm / 9.5 in</td><td>40–50 kg / 88–110 lbs</td><td>109 g / 130 g</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note">Manual measurement ±2–3 cm. Packed weight includes clear zip polybag (39 × 28 cm, 7.7 g; ±5–8% fabric lot tolerance).</p>
-
-    <h3 id="suits-sizing" style="font-size:18px;margin:28px 0 10px">02 &amp; 03 · Half-Body Elbow Shirts &amp; Full-Length Elbow Hoodies (3XL–9XL)</h3>
-    <div class="tbl-wrap">
-      <table>
-        <thead>
-          <tr><th>Size</th><th>Neck Girth</th><th>Chest Girth (Primary)</th><th>Half-Body Back Panel</th><th>Reference Dog Weight</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><b>3XL</b></td><td>30–36 cm / 12–14 in</td><td>58 cm / 23 in</td><td>18 cm / 7 in</td><td>7.5–10 kg / 16–22 lbs</td></tr>
-          <tr><td><b>4XL</b></td><td>35–40 cm / 14–15.5 in</td><td>65 cm / 25.5 in</td><td>22 cm / 8.5 in</td><td>10–14 kg / 22–31 lbs</td></tr>
-          <tr><td><b>5XL</b></td><td>40–50 cm / 15.5–19.5 in</td><td>72 cm / 28.5 in</td><td>23 cm / 9 in</td><td>14–20 kg / 31–44 lbs</td></tr>
-          <tr><td><b>6XL</b></td><td>46–56 cm / 18–22 in</td><td>80 cm / 31.5 in</td><td>24 cm / 9.5 in</td><td>20–27.5 kg / 44–61 lbs</td></tr>
-          <tr><td><b>7XL</b></td><td>50–60 cm / 19.5–23.5 in</td><td>88 cm / 34.5 in</td><td>25 cm / 10 in</td><td>27.5–37.5 kg / 61–83 lbs</td></tr>
-          <tr><td><b>8XL</b></td><td>55–65 cm / 21.5–25.5 in</td><td>95 cm / 37.5 in</td><td>26 cm / 10 in</td><td>37.5–45 kg / 83–99 lbs</td></tr>
-          <tr><td><b>9XL</b></td><td>60–68 cm / 23.5–27 in</td><td>108 cm / 42.5 in</td><td>27 cm / 10.5 in</td><td>45–50 kg / 99–110 lbs</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note">Full-length hoodies share the same 3XL–9XL chest &amp; weight brackets with full neck-to-tail torso length (full garment spec sheet included with quotation). For Korean-Linen shirts (zero vertical stretch), size up if near upper limit.</p>
-
-    <h3 id="vests-sizing" style="font-size:18px;margin:28px 0 10px">04 · Gen-3 Dry-Touch Ice-Silk Cooling Vests (3XL–9XL)</h3>
-    <div class="tbl-wrap">
-      <table>
-        <thead>
-          <tr><th>Size</th><th>Neck Girth</th><th>Chest Girth</th><th>Back Length</th><th>Reference Dog Weight</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><b>3XL</b></td><td>38 cm / 15 in</td><td>56 cm / 22 in</td><td>36 cm / 14 in</td><td>8–10 kg / 18–22 lbs</td></tr>
-          <tr><td><b>4XL</b></td><td>42 cm / 16.5 in</td><td>64 cm / 25 in</td><td>43 cm / 17 in</td><td>10–13 kg / 22–29 lbs</td></tr>
-          <tr><td><b>5XL</b></td><td>46 cm / 18 in</td><td>72 cm / 28.5 in</td><td>50 cm / 19.5 in</td><td>13–20 kg / 29–44 lbs</td></tr>
-          <tr><td><b>6XL</b></td><td>50 cm / 19.5 in</td><td>80 cm / 31.5 in</td><td>55 cm / 21.5 in</td><td>20–30 kg / 44–66 lbs</td></tr>
-          <tr><td><b>7XL</b></td><td>54 cm / 21.5 in</td><td>88 cm / 34.5 in</td><td>60 cm / 23.5 in</td><td>29–39 kg / 64–86 lbs</td></tr>
-          <tr><td><b>8XL</b></td><td>60 cm / 23.5 in</td><td>98 cm / 38.5 in</td><td>65 cm / 25.5 in</td><td>39–44 kg / 86–97 lbs</td></tr>
-          <tr><td><b>9XL</b></td><td>68 cm / 27 in</td><td>110 cm / 43.5 in</td><td>71 cm / 28 in</td><td>44–50 kg / 97–110 lbs</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h3 id="fourleg-sizing" style="font-size:18px;margin:28px 0 10px">04 · Four-Leg Suits — Cotton Joint-Padded vs. Ice-Silk Cooling (3XL–8XL)</h3>
-    <div class="tbl-wrap">
-      <table>
-        <thead>
-          <tr><th>Size</th><th>Cotton Neck / Ice-Silk Neck</th><th>Cotton Chest / Ice-Silk Chest</th><th>Back Length (Both Lines)</th><th>Reference Dog Weight</th></tr>
-        </thead>
-        <tbody>
-          <tr><td><b>3XL</b></td><td>38 cm / 37 cm</td><td>57 cm / 56 cm (22.5 / 22 in)</td><td>38–43 cm / 15–17 in</td><td>9–12 kg / 20–26 lbs</td></tr>
-          <tr><td><b>4XL</b></td><td>42 cm / 42 cm</td><td>65 cm / 64 cm (25.5 / 25 in)</td><td>44–50 cm / 17.5–19.5 in</td><td>12–16 kg / 26–35 lbs</td></tr>
-          <tr><td><b>5XL</b></td><td>46 cm / 47 cm</td><td>73 cm / 72 cm (28.5 in)</td><td>48–55 cm / 19–21.5 in</td><td>16–22.5 kg / 35–50 lbs</td></tr>
-          <tr><td><b>6XL</b></td><td>50 cm / 52 cm</td><td>81 cm / 80 cm (32 / 31.5 in)</td><td>53–60 cm / 21–23.5 in</td><td>21.5–30 kg / 47–66 lbs</td></tr>
-          <tr><td><b>7XL</b></td><td>55 cm / 57 cm</td><td>89 cm / 88 cm (35 / 34.5 in)</td><td>57–65 cm / 22.5–25.5 in</td><td>30–37.5 kg / 66–83 lbs</td></tr>
-          <tr><td><b>8XL</b></td><td>59 cm / 62 cm</td><td>97 cm / 96 cm (38 in)</td><td>62–70 cm / 24.5–27.5 in</td><td>36–45 kg / 79–99 lbs</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="note">Cotton 4-leg has light stretch (size up if at top of range). Ice-silk 4-leg has high 4-way stretch (short-coated dogs stay in size even +2–3 cm over chest; fluffy double coats size up one).</p>
-
-    <!-- Standardized Wash & Care Compliance Strip -->
-    <div class="care-strip" aria-label="Care and retail compliance">
-      <div class="care-item">
-        <svg viewBox="0 0 24 24"><path d="M3 8l2 11h14l2-11"/><path d="M5 11c2 1.5 4-1.5 7 0s5-1.5 7 0"/></svg>
-        <div><b>Hand Wash Cold ≤ 30°C</b><small>Gentle neutral detergent; wash darks separately</small></div>
-      </div>
-      <div class="care-item">
-        <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="12" r="5"/><path d="M4 4l16 16"/></svg>
-        <div><b>Do Not Tumble Dry</b><small>Prevents natural 100% cotton shrinkage</small></div>
-      </div>
-      <div class="care-item">
-        <svg viewBox="0 0 24 24"><path d="M4 16h16l-2-6H9L7 7H4"/><path d="M5 5l14 14"/></svg>
-        <div><b>Do Not Iron 3D Pad Core</b><small>Preserves sandwich-mesh loft &amp; Cooling-Silk</small></div>
-      </div>
-      <div class="care-item">
-        <svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 12h8"/></svg>
-        <div><b>Dry Flat in Shade · OEM Ready</b><small>Signed fiber-content &amp; origin declarations supplied</small></div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ==================== WHOLESALE KIT, ORDERING & ODM ==================== -->
-<section id="how" class="band-alt">
-  <div class="wrap">
-    <div class="sec-head" id="odm">
-      <div>
-        <div class="sec-eyebrow">Transparent B2B Terms</div>
-        <h2>Wholesale Kit, Ordering Flow &amp; Custom ODM</h2>
-        <p class="sec-sub">Clear minimums, fast domestic dispatch to your freight forwarder in China, and full private-label support.</p>
-      </div>
-    </div>
-
-    <div class="kit-grid">
-      <div class="steps">
-        <div class="step">
-          <h3>Low Wholesale MOQ &amp; Paid Sample Orders</h3>
-          <p><b>Stocked Wholesale MOQ:</b> 6 pcs per design (mix sizes freely) OR 10 pcs mixed across styles. Standard paid sample orders before bulk commitment are welcome — both include <b>free domestic China delivery</b> to your forwarder warehouse.</p>
-        </div>
-        <div class="step">
-          <h3>Quotation &amp; T/T USD Settlement</h3>
-          <p>Send your selected designs and target market. We reply within 24 hours (GMT+8) with tiered USD wholesale pricing, live stock counts, and Proforma Invoice. Payment via bank transfer (T/T in USD: 100% prior to dispatch for stocked orders; 30% deposit / 70% before dispatch for MTO).</p>
-        </div>
-        <div class="step">
-          <h3>48-Hour Stock Dispatch / 4–5 Week Custom ODM</h3>
-          <p>In-stock items ship within <b>2 business days (48h)</b>. Custom prints, private-label sewn-in tags, or out-of-stock production runs start at <b>60 pcs per design (up to 2 colorways)</b> with a typical 4–5 week lead time.</p>
-        </div>
-        <div class="step">
-          <h3>Delivered Free to Your China Freight Forwarder</h3>
-          <p>You keep full control of international air/sea rates through your preferred freight forwarder. We deliver free to any forwarder warehouse in China with carton dimensions, HS guidance, and scale-verified packing lists.</p>
-        </div>
-      </div>
-
-      <div>
-        <div class="prop" style="margin-bottom:14px">
-          <h3>What’s Included in Every Wholesale Order</h3>
-          <ul style="padding-left:18px;margin-top:8px;font-size:13.6px;color:var(--sub);display:grid;gap:6px">
-            <li><b style="color:var(--ink)">Neutral Retail-Ready Packaging:</b> Individual clear zip polybag with clean size sticker only — zero Chinese text, zero factory branding, ready for your FNSKU/EAN barcode.</li>
-            <li><b style="color:var(--ink)">Complete Clean Media Kit:</b> High-res pure white-BG photos, model lookbooks, macro detail shots, and clean studio/motion videos ready for your storefront or local-language captions.</li>
-            <li><b style="color:var(--ink)">Compliance Documentation:</b> Exact fiber composition declarations, care instructions, and "Made in China" origin data for EU/UK/US/AU intake.</li>
-          </ul>
-        </div>
-        <div class="kit-photos">
-          <figure><img src="assets/gallery/pack-pair.jpg" alt="Neutral zip polybag packaging" loading="lazy"><figcaption>Neutral clear zip polybag — barcode intake ready</figcaption></figure>
-          <figure><img src="assets/gallery/pack-weighed.jpg" alt="Packed pair weighed on scale" loading="lazy"><figcaption>Scale-documented weights for exact forwarder quotes</figcaption></figure>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== FAQ ==================== -->
-<section id="faq" class="faq">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="sec-eyebrow">Common Buyer Questions</div>
-        <h2>Wholesale &amp; ODM FAQ</h2>
-      </div>
-    </div>
-    <details><summary>What is your minimum order quantity (MOQ)?</summary><p>For stocked designs, our wholesale MOQ is <b>6 pieces per style</b> (sizes/colorways can be mixed) or <b>10 pieces mixed across the catalog</b>. For custom prints or made-to-order restock runs, MOQ is <b>60 pieces per design</b> (splittable across up to 2 colorways).</p></details>
-    <details><summary>Can we order samples first?</summary><p>Yes — standard paid sample orders are welcome so your team can evaluate fabric handfeel, 3-layer pad rebound, and breed fit firsthand. Domestic delivery to your designated freight forwarder warehouse in China is included free of charge.</p></details>
-    <details><summary>Do you offer custom prints or private-label woven labels?</summary><p>Yes. As an original design studio with dual production lines, we engineer custom prints on any of our proven garment blocks (60 pcs/design MOQ, ~4–5 weeks) and sew in buyer-supplied brand &amp; care labels. Buyer acts as importer of record; we supply signed fiber-content declarations and care guidance.</p></details>
-    <details><summary>Which dog breeds and weights do your patterns fit?</summary><p>Our size systems cover regular-proportioned medium and large dogs from <b>7.5 kg to 50 kg (16–110 lbs)</b> — including Border Collies, Spaniels, Australian Shepherds, Golden Retrievers, Labradors, Huskies, Standard Poodles, German Shepherds, Samoyeds, Malamutes, and Bernese Mountain Dogs. Patterns are not graded for specialty proportions (French Bulldogs, Corgis, Sighthounds) or giant breeds over 50 kg.</p></details>
-    <details><summary>Can we use your photos and videos on our Shopify, Amazon, or boutique social channels?</summary><p>Yes — wholesale partners receive full usage rights to our watermark-free white-background photos, worn lookbooks, and clean studio/field product videos ready for direct storefront embedding or local-language localization.</p></details>
-    <details><summary>How are the Holiday Clip-On Plush Charms wholesaled?</summary><p>All 14 Christmas plush charm motifs can be ordered individually by design or pre-assorted in ready-to-sell 3-pc and 5-pc holiday blind packs — an easy high-margin add-on alongside sleeves or shirts.</p></details>
-  </div>
-</section>
-
-<!-- ==================== CONTACT ==================== -->
-<section id="contact" style="padding-top:16px">
-  <div class="wrap">
-    <div class="contact-box">
-      <img class="contact-badge" src="assets/brand/hafod-mark-c.svg" alt="HAFOD Studio Patch">
-      <div class="sec-eyebrow">Direct Studio Desk · Replies Within 24h (GMT+8)</div>
+    <div class="ed-inquiry-card">
+      <img src="assets/brand/hafod-mark-c-inv.svg" alt="HAFOD Studio Patch">
+      <div class="eyebrow" style="justify-content:center;margin-bottom:6px">Direct Studio Desk · Replies Within 24h (GMT+8)</div>
       <h2>Request Wholesale Price List &amp; Stock Sheet</h2>
-      <p class="sec-sub" style="margin:8px auto 0">Click <b>+ Quote</b> on any designs above to pre-build your inquiry list, or email us directly with your store/channel, destination country, and target lines.</p>
-      <div class="email">shukeitei1@gmail.com</div>
-      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-        <a class="btn" href="mailto:shukeitei1@gmail.com?subject=Wholesale%20Price%20List%20Inquiry%20%E2%80%94%20HAFOD&amp;body=Hi%20HAFOD%20Studio%2C%0A%0AWe%20are%20interested%20in%20your%20wholesale%20catalog.%0A%0AStore%20%2F%20Channel%3A%20%0ADestination%20Country%3A%20%0ALines%20of%20interest%3A%20%0AChina%20forwarder%20warehouse%20ready%3A%20Yes%20%2F%20No%0A%0AThank%20you!">Email Wholesale Desk</a>
-      </div>
+      <p>Select styles with <b>+ Quote</b> or email us directly with your store/channel, destination country, and target lines.</p>
+      <div class="ed-email">shukeitei1@gmail.com</div>
+      <a class="btn-primary" href="mailto:shukeitei1@gmail.com?subject=Wholesale%20Price%20List%20Inquiry%20%E2%80%94%20HAFOD&amp;body=Hi%20HAFOD%20Studio%2C%0A%0AWe%20are%20interested%20in%20your%20wholesale%20catalog.%0A%0AStore%20%2F%20Channel%3A%20%0ADestination%20Country%3A%20%0ALines%20of%20interest%3A%20%0AChina%20forwarder%20warehouse%20ready%3A%20Yes%20%2F%20No%0A%0AThank%20you!">Email Wholesale Desk</a>
     </div>
   </div>
 </section>
 
 </main>
 
-<footer>
+<footer class="ed-footer">
   <div class="wrap">
-    <div class="footer-brand">
-      <img class="footer-logo" src="assets/brand/hafod-logo-c.svg" alt="HAFOD">
-      <div>Functional Dog Wear Design &amp; Manufacturing Studio, China · Direct B2B Supply</div>
-    </div>
-    <p class="disclaimer">Compliance Notice: HAFOD sleeves, elbow shirts, sweatshirts, and cooling garments are everyday physical-barrier comfort and joint-cushioning pet apparel — not veterinary medical devices, surgical dressings, or clinical treatments.</p>
+    <img src="assets/brand/hafod-logo-c-inv.svg" alt="HAFOD">
+    <div>Functional Dog Wear Design &amp; Manufacturing Studio, China · Direct B2B Supply</div>
+    <div style="max-width:680px;margin:8px auto 0;opacity:0.78">Compliance Notice: HAFOD sleeves, elbow shirts, sweatshirts, and cooling garments are everyday physical-barrier comfort and joint-cushioning pet apparel — not veterinary medical devices, surgical dressings, or clinical treatments.</div>
   </div>
 </footer>
+
+<!-- Minimal Cinema Modal for Filmstrip -->
+<dialog id="reel-modal" aria-label="Motion proof player">
+  <div class="rm-wrap">
+    <button class="rm-close" type="button" id="rm-close" aria-label="Close">✕</button>
+    <video id="rm-video" controls playsinline loop></video>
+    <div class="rm-foot">
+      <div>
+        <h4 id="rm-title"></h4>
+        <p id="rm-desc"></p>
+      </div>
+      <button type="button" class="btn-text" id="rm-style-btn" style="white-space:nowrap">View Style →</button>
+    </div>
+  </div>
+</dialog>
 
 <!-- LIGHTBOX MODAL -->
 <dialog id="lb" aria-label="Product specification modal">
@@ -1054,8 +849,9 @@
         <dt>Packaging &amp; Care</dt><dd id="lb-pack"></dd>
       </dl>
       <div class="lb-actions">
-        <button type="button" class="btn" id="lb-add-quote">+ Add to Inquiry List</button>
-        <a class="btn ghost" id="lb-quote" href="#">Email Single Quote</a>
+        <button type="button" class="btn-primary" id="lb-add-quote">+ Add to Inquiry List</button>
+        <button type="button" class="btn-text" onclick="document.getElementById('lb').close();switchView('sizing')">Full Size Chart →</button>
+        <a class="btn-text" id="lb-quote" href="#">Email Single Quote</a>
       </div>
     </div>
   </div>
@@ -1065,7 +861,7 @@
 <div class="inquiry-bar" id="inquiry-bar" role="region" aria-label="Selected wholesale inquiry items">
   <div class="inq-summary">
     <span class="inq-count" id="inq-count">0 designs</span>
-    <span id="inq-names" style="color:rgba(244,246,244,.86)"></span>
+    <span id="inq-names"></span>
   </div>
   <div class="inq-actions">
     <button type="button" class="inq-btn sec" id="inq-copy">Copy Inquiry &amp; Email</button>
@@ -1075,5 +871,125 @@
 </div>
 
 <script src="catalog.js"></script>
+<script>
+  function renderEditorialCard(item) {
+    const inQ = inquirySet.has(item.slug);
+    const hasVideo = item.hasVid || item.profile.startsWith('sleeve-');
+    const cleanZh = item.zh.split('(')[0].trim();
+    return `
+      <article class="ed-card ${inQ ? 'in-quote' : ''}" data-slug="${item.slug}">
+        <div class="ed-card-media" data-open="${item.slug}">
+          <img src="${item.card}" alt="${item.name}" loading="lazy">
+          ${hasVideo ? `<span class="ed-vid-mark" title="Includes motion video">▶</span>` : ''}
+        </div>
+        <div class="ed-card-caption">
+          <div class="ed-card-row1">
+            <span class="ed-card-title" data-open="${item.slug}">${item.name}</span>
+            <button type="button" class="ed-quote-btn ${inQ ? 'added' : ''}" data-quote="${item.slug}" aria-label="Add ${item.name} to inquiry">
+              ${inQ ? '✓ Selected' : '+ Quote'}
+            </button>
+          </div>
+          <div class="ed-card-sub">${cleanZh}</div>
+        </div>
+      </article>`;
+  }
+
+  function remountEditorial() {
+    const groups = [
+      'sleeve-daily', 'sleeve-long', 'sleeve-xmas', 'sleeve-cny',
+      'shirt-summer-cotton', 'shirt-linen', 'shirt-jersey', 'shirt-cotton',
+      'hoodie-cny', 'hoodie-brushed', 'hoodie-winter',
+      'fourleg-cotton', 'cooling-line', 'more-lifestyle'
+    ];
+    groups.forEach(g => {
+      const el = document.getElementById(`grid-${g}`);
+      if (el) el.innerHTML = CATALOG.filter(x => x.group === g).map(renderEditorialCard).join('');
+    });
+    const charmStrip = document.getElementById('charms-strip');
+    if (charmStrip) {
+      charmStrip.innerHTML = CHARM_LIST.map(c => `
+        <div class="ed-charm" data-open="holiday-charms" title="${c.name} (${c.dim})">
+          <img src="assets/charms/${c.file}" alt="${c.name} plush charm" loading="lazy">
+          <span>${c.name}</span>
+        </div>`).join('');
+    }
+  }
+
+  const origSync = syncInquiryUI;
+  syncInquiryUI = function() {
+    origSync();
+    document.querySelectorAll('.ed-card[data-slug]').forEach(card => {
+      const slug = card.dataset.slug;
+      const on = inquirySet.has(slug);
+      card.classList.toggle('in-quote', on);
+      const btn = card.querySelector('.ed-quote-btn');
+      if (btn) {
+        btn.classList.toggle('added', on);
+        btn.textContent = on ? '✓ Selected' : '+ Quote';
+      }
+    });
+  };
+
+  function switchView(viewName, skipScroll) {
+    document.querySelectorAll('.ed-view').forEach(v => v.classList.toggle('active', v.id === 'view-' + viewName));
+    document.querySelectorAll('.ed-tab').forEach(t => t.classList.toggle('active', t.dataset.view === viewName));
+    const strip = document.getElementById('cat-strip');
+    if (strip) strip.classList.toggle('hidden', viewName !== 'collection');
+    if (!skipScroll) window.scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  function routeLegacyHash() {
+    const h = location.hash;
+    if (!h) return;
+    if (['#materials', '#videos'].includes(h)) switchView('lab', true);
+    else if (['#sizing', '#suits-sizing', '#vests-sizing', '#fourleg-sizing'].includes(h)) switchView('sizing', true);
+    else if (['#how', '#odm', '#ondogs', '#faq'].includes(h)) switchView('wholesale', true);
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    remountEditorial();
+    routeLegacyHash();
+    window.addEventListener('hashchange', routeLegacyHash);
+
+    document.querySelectorAll('.ed-tab').forEach(btn => {
+      btn.addEventListener('click', () => switchView(btn.dataset.view));
+    });
+
+    const rModal = document.getElementById('reel-modal');
+    const rVid = document.getElementById('rm-video');
+    const rTitle = document.getElementById('rm-title');
+    const rDesc = document.getElementById('rm-desc');
+    const rStyleBtn = document.getElementById('rm-style-btn');
+
+    document.querySelectorAll('.ed-reel-cell').forEach(cell => {
+      const inlineVid = cell.querySelector('video');
+      cell.addEventListener('mouseenter', () => {
+        if (inlineVid) inlineVid.play().catch(() => {});
+      });
+      cell.addEventListener('mouseleave', () => {
+        if (inlineVid) { inlineVid.pause(); inlineVid.currentTime = 0; }
+      });
+      cell.addEventListener('click', () => {
+        if (inlineVid) inlineVid.pause();
+        rVid.src = cell.dataset.reel;
+        rVid.poster = cell.dataset.poster || '';
+        rVid.muted = !cell.dataset.sound;
+        rTitle.textContent = cell.dataset.title;
+        rDesc.textContent = cell.dataset.desc;
+        rStyleBtn.onclick = () => {
+          rModal.close();
+          openDesign(cell.dataset.style);
+        };
+        rModal.showModal();
+        rVid.play().catch(() => {});
+      });
+    });
+
+    const closeReel = () => { rVid.pause(); rVid.removeAttribute('src'); };
+    document.getElementById('rm-close').addEventListener('click', () => rModal.close());
+    rModal.addEventListener('close', closeReel);
+    rModal.addEventListener('click', e => { if (e.target === rModal) rModal.close(); });
+  });
+</script>
 </body>
 </html>
