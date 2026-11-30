@@ -552,7 +552,7 @@ function buildInquiryText() {
     'We would like to request your wholesale price list and current stock/lead-time sheet for:',
     ...(items.length ? items : ['- [Please list designs or full catalog]']),
     '',
-    'Estimated order type: [Trial wholesale (6 pcs/style or 10 pcs mixed) / Boutique restock / Custom ODM (60+ pcs)]',
+    'Estimated order type: [Trial wholesale (6 pcs/style or 10 pcs mixed) / Boutique restock / 60+ pc MTO with woven tags]',
     'Destination country & store/clinic name:',
     'Shipping preference: [Option 1: Door-to-Door DDP Express (duties included) / Option 2: Free delivery to my China forwarder]',
     '',

@@ -1195,6 +1195,22 @@ footer.ed-footer img { height: 32px; width: auto; margin: 0 auto 12px; }
 }
 .b2b-stat-highlight em { font-style: normal; color: var(--lime); font-weight: 500; }
 
+.ship-compact-bar {
+  margin-top: 20px;
+  padding: 15px 22px;
+  background: var(--well);
+  border: 1px solid rgba(166, 242, 80, 0.30);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 13.5px;
+  color: var(--sub);
+}
+.ship-compact-bar b { color: var(--ink); }
+
 .ship-dual-grid {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
