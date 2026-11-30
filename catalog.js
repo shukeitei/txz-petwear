@@ -239,7 +239,7 @@ const TIER_PROFILES = {
     fitNote: 'Thickest winter insulation in our catalog; size up one if your dog has a dense winter coat at the top of a chest bracket.',
     points: [
       'Three-layer quilted air-pocket fabric locks in body warmth for cold-climate walks and unheated floors',
-      'Signature scalloped cuffs + original winter illustrations stand out from clinical black rehab gear',
+      'Signature scalloped cuffs + original winter illustrations stand out from stiff black neoprene gear',
       'Maintains breathable Cooling-Silk contact over the elbow joint so pads never feel clammy indoors'
     ],
     shared: [
@@ -428,7 +428,7 @@ const CATALOG = [
     card: 'assets/suits/worn-rua-elephant-1.jpg', cardCap: 'Both colorways (Pink & Blue) — white-background photos available on request', hasVid: true,
     tags: [['100% Cotton Double-Knit', 'brand'], ['2 Colorways', '']], imgs: [] },
   { slug: 'peace-fox-suit', group: 'shirt-cotton', profile: 'shirt-cotton', name: 'Peace Fox · Half-Body Shirt', zh: '平安狐半截 · Ping’an Hu',
-    card: 'assets/suits/worn-peace-fox-suit-1.jpg', cardCap: 'Holiday studio lookbook (white-background photo on request)', hasVid: true,
+    card: 'assets/suits/worn-peace-fox-suit-1.jpg', cardPos: '50% 72%', cardCap: 'Holiday studio lookbook (white-background photo on request)', hasVid: true,
     tags: [['100% Cotton Double-Knit', 'brand'], ['Christmas', 'xmas'], ['Limited Fabric', 'limited']],
     imgs: [{ src: 'assets/suits/worn-peace-fox-suit-2.jpg', cap: 'Side view' }, { src: 'assets/suits/worn-peace-fox-suit-3.jpg', cap: 'Woodland fox print closeup' }] },
 
@@ -445,16 +445,16 @@ const CATALOG = [
     card: 'assets/suits/lazy-duck.jpg', hasVid: true, tags: [['Soft-Brushed · Low Fur-Cling', 'warm'], ['High-Density Pad', 'brand']],
     imgs: [{ src: 'assets/suits/worn-lazy-duck-1.jpg', cap: 'Full-length neck-to-tail standing fit' }, { src: 'assets/suits/worn-lazy-duck-2.jpg', cap: 'Side sitting view' }, { src: 'assets/suits/worn-lazy-duck-3.jpg', cap: 'Front view' }, { src: 'assets/suits/detail-lazy-duck-1.jpg', cap: 'Upgraded high-density pad sewn inside sleeve' }, { src: 'assets/suits/detail-lazy-duck-2.jpg', cap: 'Double-layer ribbed collar & cuff' }] },
   { slug: 'couch-pony', group: 'hoodie-brushed', profile: 'hoodie-brushed', name: 'Couch Pony', zh: '躺平马 · Tangping Ma',
-    card: 'assets/suits/couch-pony.jpg', hasVid: true, tags: [['Soft-Brushed · Low Fur-Cling', 'warm'], ['High-Density Pad', 'brand']],
+    card: 'assets/suits/couch-pony.jpg', cardFit: 'contain', hasVid: true, tags: [['Soft-Brushed · Low Fur-Cling', 'warm'], ['High-Density Pad', 'brand']],
     imgs: [{ src: 'assets/suits/worn-couch-pony-1.jpg', cap: 'Front sitting fit' }, { src: 'assets/suits/worn-couch-pony-2.jpg', cap: 'Side standing profile' }, { src: 'assets/suits/worn-hoodie-duo.jpg', cap: 'Side-by-side with Lazy Duck' }, { src: 'assets/suits/detail-couch-pony-1.jpg', cap: 'Soft-brushed low-fur-cling sleeve exterior' }] },
 
   // 03C · Full-Length Elbow Hoodies — Tier 3: Deep-Winter 3-Layer Quilted Air-Knit
   { slug: 'winter-parade', group: 'hoodie-winter', profile: 'hoodie-winter', name: 'Winter Parade', zh: '冬日万物 · Dongri Wanwu',
-    card: 'assets/suits/worn-winter-parade-1.jpg', cardCap: 'Worn — white-background photo available on request', hasVid: true,
+    card: 'assets/suits/worn-winter-parade-1.jpg', cardPos: '50% 70%', cardCap: 'Worn — white-background photo available on request', hasVid: true,
     tags: [['3-Layer Quilted Air-Knit', 'warm'], ['Deep Winter', '']],
     imgs: [{ src: 'assets/suits/worn-winter-parade-2.jpg', cap: 'Front sitting view' }, { src: 'assets/suits/worn-winter-parade-3.jpg', cap: 'Worn on merle Border Collie' }] },
   { slug: 'winter-elephant', group: 'hoodie-winter', profile: 'hoodie-winter', name: 'Winter Elephant', zh: '冬日伴象 · Dongri Banxiang',
-    card: 'assets/suits/worn-winter-elephant-1.jpg', cardCap: 'Worn — white-background photo available on request', hasVid: true,
+    card: 'assets/suits/worn-winter-elephant-1.jpg', cardPos: '50% 66%', cardCap: 'Worn — white-background photo available on request', hasVid: true,
     tags: [['3-Layer Quilted Air-Knit', 'warm'], ['Deep Winter', '']],
     imgs: [{ src: 'assets/suits/worn-winter-elephant-3.jpg', cap: 'Worn on merle Border Collie — scalloped cuff detail' }] },
 
@@ -479,16 +479,16 @@ const CATALOG = [
 
   // 05 · Secondary Lifestyle Drawer
   { slug: 'sakura-pumpkin-dress', group: 'more-lifestyle', profile: 'lifestyle-sakura', name: 'Ruffle Pumpkin Dress', zh: '小撒库拉 · 飞边南瓜裙',
-    card: 'assets/more/sakura-pumpkin-dress.jpg', cardCap: 'Worn', tags: [['Little Sakura Set', ''], ['3XL–9XL', '']],
+    card: 'assets/more/sakura-pumpkin-dress.jpg', cardFit: 'contain', cardCap: 'Worn', tags: [['Little Sakura Set', ''], ['3XL–9XL', '']],
     imgs: [{ src: 'assets/more/sakura-duo-2.jpg', cap: 'Right: Ruffle Pumpkin Dress · Left: Harness Swing Dress' }] },
   { slug: 'sakura-swing-dress', group: 'more-lifestyle', profile: 'lifestyle-sakura', name: 'Harness Swing Dress', zh: '小撒库拉 · 胸背大摆裙',
-    card: 'assets/more/sakura-swing-dress.jpg', cardCap: 'Worn — built-in D-ring harness bow', tags: [['Little Sakura Set', ''], ['3XL–9XL', '']],
+    card: 'assets/more/sakura-swing-dress.jpg', cardFit: 'contain', cardCap: 'Worn — built-in D-ring harness bow', tags: [['Little Sakura Set', ''], ['3XL–9XL', '']],
     imgs: [{ src: 'assets/more/sakura-duo-1.jpg', cap: 'Left: Harness Swing Dress · Right: Little Sakura Shirt' }, { src: 'assets/more/sakura-duo-2.jpg', cap: 'Left: Harness Swing Dress · Right: Ruffle Pumpkin Dress' }] },
   { slug: 'sakura-shirt', group: 'more-lifestyle', profile: 'lifestyle-sakura', name: 'Little Sakura Shirt', zh: '小撒库拉 · 衬衫',
-    card: 'assets/more/sakura-shirt.jpg', cardCap: 'Worn', tags: [['Little Sakura Set', ''], ['4XL–9XL', '']],
+    card: 'assets/more/sakura-shirt.jpg', cardFit: 'contain', cardCap: 'Worn', tags: [['Little Sakura Set', ''], ['4XL–9XL', '']],
     imgs: [{ src: 'assets/more/sakura-duo-1.jpg', cap: 'Right: Little Sakura Shirt · Left: Harness Swing Dress' }] },
   { slug: 'sanitary-pants', group: 'more-lifestyle', profile: 'lifestyle-care', name: 'Sanitary Pants Gen-2 — Moon Blue', zh: '生理裤2代 · 亲肤月白蓝',
-    card: 'assets/more/sanitary-pants.jpg', cardCap: 'Worn', tags: [['Female Care', 'ice'], ['3XL–8XL', '']], imgs: [] }
+    card: 'assets/more/sanitary-pants.jpg', cardFit: 'contain', cardCap: 'Worn', tags: [['Female Care', 'ice'], ['3XL–8XL', '']], imgs: [] }
 ];
 
 /* Multi-Design Inquiry Basket State */
@@ -552,9 +552,9 @@ function buildInquiryText() {
     'We would like to request your wholesale price list and current stock/lead-time sheet for:',
     ...(items.length ? items : ['- [Please list designs or full catalog]']),
     '',
-    'Estimated order type: [Trial wholesale (6 pcs/style or 10 pcs mixed) / Paid sample / Custom ODM (60+ pcs)]',
-    'Destination country & store/channel:',
-    'China freight forwarder warehouse ready: [Yes / Need recommendation]',
+    'Estimated order type: [Trial wholesale (6 pcs/style or 10 pcs mixed) / Boutique restock / Custom ODM (60+ pcs)]',
+    'Destination country & store/clinic name:',
+    'Shipping preference: [Option 1: Door-to-Door DDP Express (duties included) / Option 2: Free delivery to my China forwarder]',
     '',
     'Thank you!'
   ].join('\n');
@@ -585,7 +585,7 @@ function syncInquiryUI() {
   namesEl.textContent = names.slice(0, 3).join(', ') + (names.length > 3 ? ` +${names.length - 3} more` : '');
 
   const subject = `Wholesale Quote Request — ${n} Selected Design${n > 1 ? 's' : ''} (HAFOD)`;
-  mailLink.href = `mailto:shukeitei1@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildInquiryText())}`;
+  mailLink.href = `mailto:huiting@hafodpet.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildInquiryText())}`;
 
   const lbAddBtn = document.getElementById('lb-add-quote');
   if (lbAddBtn && lbAddBtn.dataset.slug) {
@@ -640,8 +640,8 @@ function openDesign(slug) {
   lbAdd.textContent = inquirySet.has(item.slug) ? '✓ Added to Inquiry List' : '+ Add to Inquiry List';
 
   const singleSubj = `Wholesale Quote — ${item.name} (${prof.kind})`;
-  const singleBody = `Hi HAFOD Studio,\n\nI'd like wholesale pricing and current stock availability for:\n- ${item.name} (${prof.kind})\n\nSizes & quantities:\nDestination country:\nChina forwarder warehouse ready: yes / no\n\nThanks!`;
-  document.getElementById('lb-quote').href = `mailto:shukeitei1@gmail.com?subject=${encodeURIComponent(singleSubj)}&body=${encodeURIComponent(singleBody)}`;
+  const singleBody = `Hi Huiting,\n\nI'd like wholesale pricing and current stock availability for:\n- ${item.name} (${prof.kind})\n\nSizes & quantities:\nStore / Clinic & destination country:\nShipping preference: Door-to-Door DDP Express / My China forwarder\n\nThanks!`;
+  document.getElementById('lb-quote').href = `mailto:huiting@hafodpet.com?subject=${encodeURIComponent(singleSubj)}&body=${encodeURIComponent(singleBody)}`;
 
   const stage = document.getElementById('lb-stage');
   const capEl = document.getElementById('lb-cap');
@@ -702,7 +702,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const copyBtn = document.getElementById('inq-copy');
   copyBtn.addEventListener('click', async () => {
-    const text = `To: shukeitei1@gmail.com\n\n${buildInquiryText()}`;
+    const text = `To: huiting@hafodpet.com\n\n${buildInquiryText()}`;
     try {
       await navigator.clipboard.writeText(text);
       const orig = copyBtn.textContent;
