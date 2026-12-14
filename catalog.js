@@ -585,7 +585,7 @@ function syncInquiryUI() {
   namesEl.textContent = names.slice(0, 3).join(', ') + (names.length > 3 ? ` +${names.length - 3} more` : '');
 
   const subject = `Wholesale Quote Request — ${n} Selected Design${n > 1 ? 's' : ''} (HAFOD)`;
-  mailLink.href = `mailto:huiting@hafodpet.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildInquiryText())}`;
+  mailLink.href = `mailto:${(window.HAFOD_DESK||{}).email||'huiting@hafodpet.com'}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(buildInquiryText())}`;
 
   const lbAddBtn = document.getElementById('lb-add-quote');
   if (lbAddBtn && lbAddBtn.dataset.slug) {
@@ -640,8 +640,8 @@ function openDesign(slug) {
   lbAdd.textContent = inquirySet.has(item.slug) ? '✓ Added to Inquiry List' : '+ Add to Inquiry List';
 
   const singleSubj = `Wholesale Quote — ${item.name} (${prof.kind})`;
-  const singleBody = `Hi Huiting,\n\nI'd like wholesale pricing and current stock availability for:\n- ${item.name} (${prof.kind})\n\nSizes & quantities:\nStore / Clinic & destination country:\nShipping preference: Door-to-Door DDP Express / My China forwarder\n\nThanks!`;
-  document.getElementById('lb-quote').href = `mailto:huiting@hafodpet.com?subject=${encodeURIComponent(singleSubj)}&body=${encodeURIComponent(singleBody)}`;
+  const singleBody = `Hi ${(window.HAFOD_DESK||{}).name||'Huiting'},\n\nI'd like wholesale pricing and current stock availability for:\n- ${item.name} (${prof.kind})\n\nSizes & quantities:\nStore / Clinic & destination country:\nShipping preference: Door-to-Door DDP Express / My China forwarder\n\nThanks!`;
+  document.getElementById('lb-quote').href = `mailto:${(window.HAFOD_DESK||{}).email||'huiting@hafodpet.com'}?subject=${encodeURIComponent(singleSubj)}&body=${encodeURIComponent(singleBody)}`;
 
   const stage = document.getElementById('lb-stage');
   const capEl = document.getElementById('lb-cap');
@@ -702,7 +702,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const copyBtn = document.getElementById('inq-copy');
   copyBtn.addEventListener('click', async () => {
-    const text = `To: huiting@hafodpet.com\n\n${buildInquiryText()}`;
+    const text = `To: ${(window.HAFOD_DESK||{}).email||'huiting@hafodpet.com'}\n\n${buildInquiryText()}`;
     try {
       await navigator.clipboard.writeText(text);
       const orig = copyBtn.textContent;
