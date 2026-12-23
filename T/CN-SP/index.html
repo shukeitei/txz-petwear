@@ -4,82 +4,415 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>生理裤穿法与洗护 · 它小灶</title>
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/svg+xml" href="/assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
 <style>
   :root {
     --paper: #FAF9F5;
+    --card: #FFFFFF;
     --navy: #0F2137;
     --ink: #1A314D;
     --steel: #455E7B;
-    --tint: #F0F4F9;
+    --muted: #6E849E;
+    --tint: #EEF3F9;
     --hair: #DCE5F0;
+    --hair-strong: #C8D7E8;
     --green: #1F852C;
+    --green-mark: #2B9938;
     --warn: #C64B18;
+    --warn-bg: #FDF5F1;
+    --font-sans: "Inter", "Noto Sans SC", "Source Han Sans SC", "Noto Sans CJK SC", "HarmonyOS Sans SC", sans-serif;
+    --font-display: "Jost", "Inter", "Noto Sans SC", "Source Han Sans SC", "Noto Sans CJK SC", sans-serif;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
   body {
     background: var(--paper);
     color: var(--ink);
-    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-    font-size: 17px;
-    line-height: 1.7;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.68;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
-  .wrap { max-width: 520px; margin: 0 auto; padding: 32px 16px 48px; }
-  header { text-align: center; padding-bottom: 22px; border-bottom: 1px solid var(--hair); }
-  .brand { font-size: 13px; letter-spacing: .35em; text-indent: .35em; color: var(--steel); }
-  h1 { font-size: 26px; color: var(--navy); margin: 8px 0 6px; letter-spacing: .08em; }
-  .for { color: var(--steel); }
-  .warn { color: var(--warn); font-weight: 600; }
-  .step { padding: 24px 0; border-bottom: 1px solid var(--hair); }
-  .step h2 { font-size: 19px; color: var(--navy); margin-bottom: 8px; }
-  .step h2 span { color: var(--green); margin-right: 8px; font-family: -apple-system, sans-serif; }
+  .wrap { max-width: 500px; margin: 0 auto; padding: 14px 16px 44px; }
+
+  /* 抬头栏：品牌标识 + 右侧克制小超链 */
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .brand-lock {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .brand-mark {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    display: block;
+  }
+  .brand-name {
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    color: var(--navy);
+    white-space: nowrap;
+  }
+  .toplink {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--steel);
+    text-decoration: none;
+    padding: 2px 0;
+    border-bottom: 1px solid var(--hair-strong);
+    line-height: 1.35;
+    white-space: nowrap;
+    transition: color .16s ease, border-color .16s ease;
+  }
+  .toplink:hover, .toplink:active {
+    color: var(--navy);
+    border-bottom-color: var(--navy);
+  }
+  .toplink svg { width: 12px; height: 12px; flex-shrink: 0; opacity: .82; }
+
+  /* 首屏：紧凑标题 + 穿戴教学主视频 */
+  .hero {
+    padding: 13px 0 18px;
+    border-bottom: 1px solid var(--hair);
+  }
+  .hero-head { text-align: center; }
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.28;
+    letter-spacing: .04em;
+  }
+  .scope-line {
+    margin-top: 5px;
+    font-size: 13px;
+    line-height: 1.45;
+    color: var(--steel);
+  }
+  .warn-line {
+    margin-top: 2px;
+    font-size: 12.5px;
+    line-height: 1.4;
+    color: var(--warn);
+    font-weight: 600;
+  }
+
+  .hero-figure { margin-top: 11px; }
+  .video-shell {
+    width: 100%;
+    max-width: 336px;
+    margin: 0 auto;
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--tint);
+    border: 1px solid var(--hair);
+    box-shadow: 0 8px 22px rgba(15, 33, 55, 0.06);
+  }
+  .video-shell video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    background: var(--tint);
+  }
+  .video-shell.rollup {
+    max-width: 252px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(15, 33, 55, 0.04);
+  }
+  .video-shell.rollup video {
+    aspect-ratio: 9 / 16;
+  }
+  figcaption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--steel);
+    margin-top: 8px;
+  }
+  .cap-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--green-mark);
+    flex-shrink: 0;
+  }
+
+  /* 分步穿法与洗护说明 */
+  .step { padding: 20px 0; border-bottom: 1px solid var(--hair); }
+  .step h2 {
+    display: flex;
+    align-items: baseline;
+    font-size: 17.5px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 7px;
+    line-height: 1.4;
+  }
+  .step h2 span {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--green);
+    margin-right: 8px;
+    letter-spacing: .04em;
+    flex-shrink: 0;
+  }
+  .step p { font-size: 15.5px; color: var(--ink); }
   .step p + p { margin-top: 6px; }
-  figure { margin-top: 16px; }
-  video {
-    display: block; width: 100%; max-width: 420px; margin: 0 auto;
-    height: auto; border-radius: 14px; background: var(--tint);
+  .step figure { margin-top: 14px; }
+  .warn-bar {
+    margin-top: 8px !important;
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 8px;
+    background: var(--warn-bg);
+    color: var(--warn) !important;
+    font-size: 14px !important;
+    font-weight: 600;
   }
-  figcaption { text-align: center; font-size: 14px; color: var(--steel); margin-top: 8px; }
+
   .fabric {
-    margin-top: 24px; padding: 14px 16px; background: var(--tint);
-    border: 1px solid var(--hair); border-radius: 14px; font-size: 15px;
+    margin-top: 20px;
+    padding: 12px 15px;
+    background: var(--card);
+    border: 1px solid var(--hair);
+    border-radius: 12px;
+    font-size: 14.5px;
+    color: var(--steel);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
   }
-  footer { text-align: center; margin-top: 28px; font-size: 12px; letter-spacing: .22em; color: var(--steel); }
+  .fabric strong { color: var(--navy); font-weight: 600; }
+
+  /* 底部微信小店二维码卡（呼应生理裤方案B v2吊牌背面定位槽） */
+  .wx-shop-card {
+    margin-top: 22px;
+    padding: 22px 18px 20px;
+    background: var(--tint);
+    border: 1px solid var(--hair-strong);
+    border-radius: 18px;
+    text-align: center;
+    scroll-margin-top: 24px;
+    outline: none;
+    transition: border-color .35s ease, box-shadow .35s ease;
+  }
+  .wx-shop-card.is-focus {
+    border-color: var(--green-mark);
+    box-shadow: 0 0 0 4px rgba(43, 153, 56, 0.14), 0 10px 26px rgba(15, 33, 55, 0.06);
+  }
+  .wx-shop-card.is-focus .wx-guide {
+    color: var(--green);
+  }
+  @keyframes wxFocusSlot {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(43, 153, 56, 0.22); }
+    45% { transform: scale(1.022); box-shadow: 0 0 0 7px rgba(43, 153, 56, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(43, 153, 56, 0); }
+  }
+  .wx-shop-card.is-focus .qr-slot {
+    border-color: var(--green-mark);
+    animation: wxFocusSlot 1.25s ease-out 1;
+  }
+  .wx-kicker {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .18em;
+    color: var(--green);
+  }
+  .wx-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-top: 3px;
+    letter-spacing: .03em;
+  }
+  .wx-sub {
+    font-size: 13px;
+    color: var(--steel);
+    margin-top: 3px;
+  }
+  .qr-slot {
+    position: relative;
+    width: 188px;
+    height: 188px;
+    margin: 15px auto 13px;
+    padding: 12px;
+    background: var(--card);
+    border: 1px solid var(--hair-strong);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  /* 四角清亮绿 L 型定位标 */
+  .qr-corner {
+    position: absolute;
+    width: 11px;
+    height: 11px;
+    border-color: var(--green-mark);
+    border-style: solid;
+    pointer-events: none;
+  }
+  .qr-corner.tl { top: 6px; left: 6px; border-width: 2px 0 0 2px; border-top-left-radius: 3px; }
+  .qr-corner.tr { top: 6px; right: 6px; border-width: 2px 2px 0 0; border-top-right-radius: 3px; }
+  .qr-corner.bl { bottom: 6px; left: 6px; border-width: 0 0 2px 2px; border-bottom-left-radius: 3px; }
+  .qr-corner.br { bottom: 6px; right: 6px; border-width: 0 2px 2px 0; border-bottom-right-radius: 3px; }
+
+  /* 真实太阳码/二维码 img：必须保持原生 img 且开启 -webkit-touch-callout 以支持微信长按识别 */
+  .qr-img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    display: block;
+    border-radius: 6px;
+    -webkit-touch-callout: default;
+  }
+  .qr-placeholder {
+    width: 156px;
+    height: 156px;
+    border: 1.5px dashed var(--hair-strong);
+    border-radius: 10px;
+    background: var(--paper);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    gap: 6px;
+    color: var(--steel);
+  }
+  .qr-placeholder svg { width: 28px; height: 28px; color: var(--navy); opacity: .78; }
+  .qr-ph-title { font-size: 12.5px; font-weight: 600; color: var(--navy); line-height: 1.35; }
+  .qr-ph-note { font-size: 11px; color: var(--muted); line-height: 1.35; }
+
+  .wx-guide {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink);
+    transition: color .3s ease;
+  }
+  .wx-focus-tip {
+    margin-top: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--green);
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: opacity .28s ease, max-height .28s ease;
+  }
+  .wx-shop-card.is-focus .wx-focus-tip {
+    opacity: 1;
+    max-height: 24px;
+  }
+  .wx-direct {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    margin-top: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--green);
+    text-decoration: none;
+  }
+  .wx-direct[hidden], .qr-img[hidden], .qr-placeholder[hidden] { display: none !important; }
+
+  footer {
+    text-align: center;
+    margin-top: 26px;
+    font-family: var(--font-display);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: .22em;
+    color: var(--muted);
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
 
-  <header>
-    <div class="brand">它小灶 · HAFOD</div>
-    <h1>生理裤穿法与洗护</h1>
-    <p class="for">适用：发情期 · 母狗绝育术后 · 公狗防标记</p>
-    <p class="warn">公狗绝育术后不适用</p>
-  </header>
+  <nav class="topbar" aria-label="品牌与店铺导航">
+    <div class="brand-lock">
+      <svg class="brand-mark" viewBox="0 0 312 312" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><clipPath id="cn-sp-mark"><path d="M74 0H238C278.87 0 312 33.13 312 74V238C312 278.87 278.87 312 238 312H74C33.13 312 0 278.87 0 238V74C0 33.13 33.13 0 74 0Z"/></clipPath></defs>
+        <g clip-path="url(#cn-sp-mark)">
+          <rect width="312" height="312" fill="#0F2137"/>
+          <circle cx="81" cy="77" r="17" fill="#D95B26"/>
+          <g transform="translate(-27, 53) scale(0.89)">
+            <path fill="#FAF9F5" d="M207.94 324C205.44 324 204.64 322.5 204.94 320.22L206.22 304.1L206.64 289.33L206.28 275.69L205.17 263.01L203.4 251.12L201.04 239.85L198.18 229.02L194.91 218.47L191.28 207.9L188.04 198.05L185.81 189.22L184.56 181.5L184.21 175L184.63 169.84L185.6 166.07L186.86 163.6L188.25 162.03L189.87 160.97L196.11 158.11L202.3 155.07L208.35 151.84L214.16 148.39L219.64 144.7L224.72 140.69L229.3 136.24L233.25 131.13L236.49 124.45L237.6 119.64L237.97 114.72L237.46 109.72L235.89 104.8L234.66 102.45C227.4 97.5 227.9 94.5 228.4 91.5C229.2 75.5 233 59 240 46C245 39 260 39 271 43C275 45 276 48 273 53L265 69C263 73 259 73 257 69L242 52L253 74C257 79 264 79 268 73L273 58C285 59 295 63 304 68C314 73 330 74 344 76C354 78 357 85 354 93C350 104 332 114 310 121C288 128 282 152 293 188C304 225 321 255 339 273C349 283 346 324 327 324Z"/>
+            <path fill="#FAF9F5" d="M46 324C38 302 37 278 42 254C47 221 77 178 106 123.5L108.79 126.6L112.66 128.28L116.94 128.87L121.41 128.13L125.76 125.94L129.49 123.03L132.72 119.61L135.42 115.75L137.56 111.53L139.12 107.04L140.07 102.34L140.37 97.51L139.98 92.63L138.93 88.91L136.59 87.45L133.91 88.07L132.45 90.41L132.86 93.72L133.17 97.57L132.93 101.4L132.18 105.14L130.94 108.72L129.24 112.05L127.13 115.07L124.64 117.72L121.81 119.92L119.17 121.29L116.87 121.67L114.65 121.36L112.46 120.4L110.36 118.81L108.48 116.68L106.96 114.12L106.37 112.74C105.5 106 106.5 100 107 96C110 80 129 73 150 77C162 79 171 87 179 95C186 101 200 102 214 103C224 104 228 111 225 121C221 132 203 142 185 150C170 157 168 179 180 212C191 243 198 270 193 319C192 324 186 324 174 324Z"/>
+          </g>
+        </g>
+      </svg>
+      <span class="brand-name">它小灶 · HAFOD</span>
+    </div>
+    <a class="toplink" id="top-shop-link" href="#wx-shop">
+      <span>微信小店</span>
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 3.5L10.5 8L6 12.5"/>
+      </svg>
+    </a>
+  </nav>
+
+  <section class="hero" aria-label="穿戴教学视频">
+    <div class="hero-head">
+      <h1>生理裤穿法与洗护</h1>
+      <p class="scope-line">适用：发情期 · 母狗绝育术后 · 公狗防标记</p>
+      <p class="warn-line">公狗绝育术后不适用</p>
+    </div>
+    <figure class="hero-figure">
+      <div class="video-shell">
+        <video src="/assets/videos/heat-pants-fitting-cn.mp4" poster="/assets/videos/heat-pants-fitting-poster.jpg" width="1080" height="1440" playsinline webkit-playsinline x5-video-player-type="h5-page" controls preload="metadata"></video>
+      </div>
+      <figcaption><span class="cap-dot" aria-hidden="true"></span><span>完整穿法演示（26 秒 · 有声音讲解）</span></figcaption>
+    </figure>
+  </section>
 
   <section class="step">
     <h2><span>01</span>穿戴认准头尾 · 垫片居中</h2>
     <p>抽绳扣朝屁股，白色纯棉内裆朝肚皮。尾巴从尾巴洞穿出，再扣好双肩、腰、腹三处魔术贴。</p>
     <p>普通人用日用卫生巾粘在内裆中缝，护翼往内折，脏了随时换。</p>
-    <figure>
-      <video src="/assets/videos/heat-pants-fitting-cn.mp4" poster="/assets/videos/heat-pants-fitting-poster.jpg" playsinline controls preload="metadata"></video>
-      <figcaption>完整穿法演示（26 秒，有声音）</figcaption>
-    </figure>
   </section>
 
   <section class="step">
     <h2><span>02</span>临时遛狗排便 · 免脱盘腰</h2>
     <p>穿着时别让狗狗直接尿。出门前解开腰腹魔术贴，掏出尾巴，把裤兜往上收拢绑在腰间就能上厕所，不用整件脱下。</p>
     <figure>
-      <video src="/assets/videos/heat-pants-rollup.mp4" poster="/assets/videos/heat-pants-rollup-poster.jpg" muted loop playsinline controls preload="metadata"></video>
-      <figcaption>遛狗时向上收拢</figcaption>
+      <div class="video-shell rollup">
+        <video src="/assets/videos/heat-pants-rollup.mp4" poster="/assets/videos/heat-pants-rollup-poster.jpg" width="720" height="1280" muted loop playsinline webkit-playsinline x5-video-player-type="h5-page" controls preload="metadata"></video>
+      </div>
+      <figcaption>遛狗时向上收拢绑在腰间（静音示意）</figcaption>
     </figure>
   </section>
 
   <section class="step">
     <h2><span>03</span>洗前必扣魔术贴 · 轻柔手洗</h2>
     <p>下水前扣紧全部魔术贴，防止勾纱。40°C 以下温水加中性洗涤剂，轻按手洗。</p>
-    <p class="warn">× 禁洗衣机搅洗　× 禁柔顺剂　× 禁烘干</p>
+    <p class="warn-bar">× 禁洗衣机搅洗　× 禁柔顺剂　× 禁烘干</p>
   </section>
 
   <section class="step">
@@ -87,10 +420,90 @@
     <p>血渍遇热水会凝固卡进纤维，一定先用冷水加内衣清洗液浸泡。避光阴干，晾干透再解开魔术贴。</p>
   </section>
 
-  <div class="fabric">面料：棉涤提花 · 100% 纯棉内裆</div>
+  <div class="fabric">
+    <span><strong>面料成分</strong>　棉涤提花 · 100% 纯棉内裆</span>
+  </div>
+
+  <section class="wx-shop-card" id="wx-shop" tabindex="-1" aria-label="它小灶制衣间微信小店">
+    <div class="wx-kicker">WECHAT STORE</div>
+    <h2 class="wx-title">微信小店 · 它小灶制衣间</h2>
+    <p class="wx-sub">换码补购 · 中大型犬现货服饰 · 微信客服答疑</p>
+    <div class="qr-slot">
+      <span class="qr-corner tl" aria-hidden="true"></span>
+      <span class="qr-corner tr" aria-hidden="true"></span>
+      <span class="qr-corner bl" aria-hidden="true"></span>
+      <span class="qr-corner br" aria-hidden="true"></span>
+      <img class="qr-img" id="wx-qr-img" src="./wx-shop-qr.png" alt="它小灶制衣间 微信小店下单太阳码" width="160" height="160">
+      <div class="qr-placeholder" id="wx-qr-placeholder" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 8h12l-1 12H7L6 8z"/>
+          <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+        </svg>
+        <div class="qr-ph-title">微信小店太阳码占位</div>
+        <div class="qr-ph-note">待后台导出店铺码替换</div>
+      </div>
+    </div>
+    <p class="wx-guide">微信内长按识别二维码 · 直达小店与客服</p>
+    <p class="wx-focus-tip" id="wx-focus-tip" aria-live="polite">长按上方太阳码即可进入「它小灶制衣间」</p>
+    <a class="wx-direct" id="bottom-shop-link" href="#wx-shop" hidden>或点此直接进入微信小店 ›</a>
+  </section>
 
   <footer>CARE FOR LONG · LOVE LASTS</footer>
 
 </div>
+<script>
+  /* 微信小店接入配置（导出官方店铺太阳码/二维码与H5链接后填入即可一键启用）：
+     1. 将 store.weixin.qq.com 导出的永久店铺二维码/太阳码存为同目录 wx-shop-qr.png，并将 qrImage 设为 "./wx-shop-qr.png"
+     2. （可选）将后台导出的官方店铺 H5 链接（https://channels.weixin.qq.com/shop/b/...）填入 h5Url；未填时顶部小超链默认平滑滚至页底二维码区 */
+  (function () {
+    var WX_SHOP_CONFIG = {
+      qrImage: "./wx-shop-qr.png",
+      h5Url: ""
+    };
+    var qrImg = document.getElementById("wx-qr-img");
+    var qrPh = document.getElementById("wx-qr-placeholder");
+    var topLink = document.getElementById("top-shop-link");
+    var btmLink = document.getElementById("bottom-shop-link");
+    var shopCard = document.getElementById("wx-shop");
+    var focusTimer = null;
+
+    if (WX_SHOP_CONFIG.qrImage && qrImg && qrPh) {
+      qrImg.onerror = function () {
+        qrImg.hidden = true;
+        qrPh.hidden = false;
+      };
+      if (qrImg.getAttribute("src") !== WX_SHOP_CONFIG.qrImage) {
+        qrImg.src = WX_SHOP_CONFIG.qrImage;
+      }
+      qrPh.hidden = true;
+      qrImg.hidden = false;
+    }
+
+    function triggerShopFocus() {
+      if (!shopCard) return;
+      shopCard.classList.remove("is-focus");
+      void shopCard.offsetWidth;
+      shopCard.classList.add("is-focus");
+      clearTimeout(focusTimer);
+      focusTimer = setTimeout(function () {
+        shopCard.classList.remove("is-focus");
+      }, 2600);
+    }
+
+    if (WX_SHOP_CONFIG.h5Url) {
+      if (topLink) topLink.href = WX_SHOP_CONFIG.h5Url;
+      if (btmLink) {
+        btmLink.href = WX_SHOP_CONFIG.h5Url;
+        btmLink.hidden = false;
+      }
+    } else if (topLink && shopCard) {
+      topLink.addEventListener("click", function (e) {
+        e.preventDefault();
+        shopCard.scrollIntoView({ behavior: "smooth", block: "center" });
+        setTimeout(triggerShopFocus, 320);
+      });
+    }
+  })();
+</script>
 </body>
 </html>
